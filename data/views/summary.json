@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T09:35:27.912Z",
-  "economyState": "経済が今は、不安定で不確実な状況にあります。金利の差や株価の不安定さが示すように、投資のリスクが高まっています。雇用や消費の状況は、まだやや不安定な状態ですが、悪化の兆候は見られていません。",
+  "generatedAt": "2026-11-29T09:37:40.352Z",
+  "economyState": "経済は不安定な状態にあるようで、金融市場の不安感が高まり、金融環境が厳しくなっている。金利の格差が拡大しており、投資家の不安が高まっているようだ。失業保険申請の件数も増加している。",
   "economyStateFactCount": 5,
   "warnings": [],
   "highlights": [
@@ -11,7 +11,7 @@
       "relativeStrength": 2.15,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "金鉱株は、下落率が深い中でもSPYに対して相対的に強い傾向にある。"
+      "note": "金鉱株がSPYに対して相対的に強いことから注目に値する。"
     },
     {
       "id": "etf-uso",
@@ -20,7 +20,7 @@
       "relativeStrength": 3.46,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "原油は、下落率が深い中でもSPYに対して相対的に強い傾向にある。"
+      "note": "原油がSPYに対して相対的に強いことから注目に値する。"
     },
     {
       "id": "etf-corn",
@@ -29,7 +29,7 @@
       "relativeStrength": 4.18,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "コーンは、下落率が深い中でもSPYに対して相対的に強い傾向にある。"
+      "note": "コーンがSPYに対して相対的に強いことから注目に値する。"
     },
     {
       "id": "etf-eido",
@@ -38,7 +38,7 @@
       "relativeStrength": 1.31,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "インドネシアは、下落率が深い中でもSPYに対して相対的に強い傾向にある。"
+      "note": "インドネシアがSPYに対して相対的に強いことから注目に値する。"
     }
   ]
 }
