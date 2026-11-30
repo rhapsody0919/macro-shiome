@@ -12905,16 +12905,16 @@
       "jpConsumption": null,
       "jpDisposableIncome": null,
       "jpPropensityToConsume": null,
-      "jpIndustrialProduction": null,
-      "jpShipments": null,
-      "jpInventory": null,
+      "jpIndustrialProduction": 102.2,
+      "jpShipments": 101.2,
+      "jpInventory": 98.8,
       "jpOperatingRate": null,
       "jpBankLending": 6034773,
       "jpMonetaryBase": 5325717,
       "jpWorkingHours": null,
       "jpPublicWorks": null,
       "jpCpiCoreCore": 2.2,
-      "jpInventoryRatio": null,
+      "jpInventoryRatio": 105.5,
       "jpTopix": 3965.07,
       "jpConsumptionIndex": null,
       "jpCpiCore": 2.2,
@@ -12936,9 +12936,9 @@
       "jpDiCoincident": null,
       "jpDiLagging": null,
       "jpGdpGrowth": null,
-      "jpHousingStarts": null,
-      "jpHousingStartsOwned": null,
-      "jpHousingStartsRented": null,
+      "jpHousingStarts": 714504,
+      "jpHousingStartsOwned": 16372,
+      "jpHousingStartsRented": 24610,
       "jobOpenings": null,
       "bidToCover": 2.77,
       "nyFedSurvey": 25.5,
@@ -13276,15 +13276,15 @@
     },
     {
       "indicatorId": "jp-industrial-production",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-10-01"
     },
     {
       "indicatorId": "jp-shipments",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-10-01"
     },
     {
       "indicatorId": "jp-inventory",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-10-01"
     },
     {
       "indicatorId": "jp-operating-rate",
@@ -13312,7 +13312,7 @@
     },
     {
       "indicatorId": "jp-inventory-ratio",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-10-01"
     },
     {
       "indicatorId": "jp-topix",
@@ -13388,15 +13388,15 @@
     },
     {
       "indicatorId": "jp-housing-starts",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-10-01"
     },
     {
       "indicatorId": "jp-housing-starts-owned",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-10-01"
     },
     {
       "indicatorId": "jp-housing-starts-rented",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-10-01"
     },
     {
       "indicatorId": "job-openings",
