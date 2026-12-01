@@ -1,44 +1,26 @@
 {
-  "generatedAt": "2026-11-30T10:46:39.958Z",
-  "economyState": "経済は不安定な状況にあるようで、短期的なリスクが高まっているようだ。金利の差や不安定性が増していることを示す指標が数多く出ており、投資家の不安が高まっているようだ。雇用状況は悪化の兆候が見られ、経済の不確実性が増しているようだ。",
+  "generatedAt": "2026-12-01T18:17:31.109Z",
+  "economyState": "経済は安定感が低く、不安定な傾向が続いています。金融環境の変化は不安定で、企業や消費者の投資意思は低くなっています。労働市場の状況も悪化し、失業の可能性が高くなっています。",
   "economyStateFactCount": 5,
   "warnings": [],
   "highlights": [
     {
-      "id": "etf-gdx",
-      "name": "金鉱株 (GDX)",
-      "drawdown": 31.65,
-      "relativeStrength": 2.15,
-      "hasBreakout": false,
-      "signalCount": 2,
-      "note": null
-    },
-    {
-      "id": "etf-uso",
-      "name": "原油 (USO)",
-      "drawdown": 18.73,
-      "relativeStrength": 3.46,
-      "hasBreakout": false,
-      "signalCount": 2,
-      "note": null
-    },
-    {
       "id": "etf-corn",
       "name": "コーン (CORN)",
-      "drawdown": 20.37,
-      "relativeStrength": 4.18,
+      "drawdown": 20.46,
+      "relativeStrength": 2.61,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "コーンの価格はSPYの相対的に高い値を示している。"
     },
     {
       "id": "etf-eido",
       "name": "インドネシア (EIDO)",
-      "drawdown": 54.34,
-      "relativeStrength": 1.31,
+      "drawdown": 53.32,
+      "relativeStrength": 2.12,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "インドネシアの市場はSPYの相対的に高い値を示している。"
     }
   ]
 }

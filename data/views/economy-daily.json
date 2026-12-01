@@ -1,115 +1,5 @@
 [
   {
-    "date": "2016-11-01",
-    "wti": 46.66,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-02",
-    "wti": 45.32,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-03",
-    "wti": 44.66,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-04",
-    "wti": 44.07,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-07",
-    "wti": 44.88,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-08",
-    "wti": 44.96,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-09",
-    "wti": 45.2,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-10",
-    "wti": 44.62,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-11",
-    "wti": 43.39,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-14",
-    "wti": 43.29,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-15",
-    "wti": 45.86,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-16",
-    "wti": 45.56,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-17",
-    "wti": 45.37,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-18",
-    "wti": 45.69,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-21",
-    "wti": 47.48,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-22",
-    "wti": 48.07,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-23",
-    "wti": 46.72,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-24",
-    "wti": 46.72,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-25",
-    "wti": 46.72,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-28",
-    "wti": 45.66,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-29",
-    "wti": 45.29,
-    "newJobPostings": null
-  },
-  {
-    "date": "2016-11-30",
-    "wti": 49.41,
-    "newJobPostings": null
-  },
-  {
     "date": "2016-12-01",
     "wti": 51.08,
     "newJobPostings": null
@@ -13146,6 +13036,11 @@
   },
   {
     "date": "2026-11-30",
+    "wti": 82.24,
+    "newJobPostings": null
+  },
+  {
+    "date": "2026-12-01",
     "wti": 82.24,
     "newJobPostings": null
   }
