@@ -12755,7 +12755,7 @@
       "payrolls": 0.56,
       "employmentLevel": null,
       "fullTimeEmployment": null,
-      "adpEmployment": 0.62,
+      "adpEmployment": 0.61,
       "realIncomeExTransfer": 0.8,
       "realDisposablePerCapita": 1.36,
       "realDisposableTotal": 1.61,
@@ -12863,7 +12863,7 @@
       "payrolls": null,
       "employmentLevel": null,
       "fullTimeEmployment": null,
-      "adpEmployment": null,
+      "adpEmployment": 0.61,
       "realIncomeExTransfer": null,
       "realDisposablePerCapita": null,
       "realDisposableTotal": null,
@@ -12910,7 +12910,7 @@
       "jpInventory": null,
       "jpOperatingRate": null,
       "jpBankLending": null,
-      "jpMonetaryBase": null,
+      "jpMonetaryBase": 5308554,
       "jpWorkingHours": null,
       "jpPublicWorks": null,
       "jpCpiCoreCore": null,
@@ -13051,7 +13051,7 @@
       "bidToCover": null,
       "nyFedSurvey": null,
       "phillyFedSurvey": null,
-      "sp500Yoy": 7.81,
+      "sp500Yoy": 8.68,
       "usTenYearMonthly": null,
       "jpTenYear": null,
       "deTenYear": null,
@@ -13108,7 +13108,7 @@
     },
     {
       "indicatorId": "adp-employment",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "real-income-ex-transfer",
@@ -13296,7 +13296,7 @@
     },
     {
       "indicatorId": "jp-monetary-base",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-working-hours",
