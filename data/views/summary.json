@@ -1,35 +1,26 @@
 {
-  "generatedAt": "2026-12-02T23:32:38.932Z",
-  "economyState": "経済は不安定な状態にあり、金融市場ではリスクに対する懸念が高まっています。短期債と長期債の利回り差が広がり、ハイリスク債の利回りが高くなっています。また、株価の不安定性も高まり、株式市場でのリスクが増大しています。失業保険申請の件数も増加しており、労働市場でも不安定な傾向が見られます。",
+  "generatedAt": "2026-12-04T02:41:17.195Z",
+  "economyState": "経済は不安定な状態にあることが示唆されます。利回り差や金利の差が拡大し、株価の不安定性も高まっています。失業保険申請件数も増加しているため、経済の回復が進んでいない可能性があります。",
   "economyStateFactCount": 5,
   "warnings": [],
   "highlights": [
     {
       "id": "etf-gdx",
       "name": "金鉱株 (GDX)",
-      "drawdown": 31.3,
-      "relativeStrength": 1.21,
+      "drawdown": 30.02,
+      "relativeStrength": 3.06,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "金鉱株が下落率が深い銘柄の一角であり、SPYに対して相対的に強いため注目に値する。"
+      "note": "金鉱株がSPYに対して相対的に強いことから注目に値する。"
     },
     {
       "id": "etf-corn",
       "name": "コーン (CORN)",
-      "drawdown": 19.78,
-      "relativeStrength": 3.46,
+      "drawdown": 20.01,
+      "relativeStrength": 3.12,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "コーンが下落率が深い銘柄の一角であり、SPYに対して相対的に強いため注目に値する。"
-    },
-    {
-      "id": "etf-eido",
-      "name": "インドネシア (EIDO)",
-      "drawdown": 53.66,
-      "relativeStrength": 1.35,
-      "hasBreakout": false,
-      "signalCount": 2,
-      "note": "インドネシアが下落率が深い銘柄の一角であり、SPYに対して相対的に強いため注目に値する。"
+      "note": "コーンがSPYに対して相対的に強いことから注目に値する。"
     }
   ]
 }
