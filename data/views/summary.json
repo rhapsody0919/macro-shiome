@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T02:41:17.195Z",
-  "economyState": "経済は不安定な状態にあることが示唆されます。利回り差や金利の差が拡大し、株価の不安定性も高まっています。失業保険申請件数も増加しているため、経済の回復が進んでいない可能性があります。",
+  "generatedAt": "2026-12-05T09:56:42.021Z",
+  "economyState": "経済は安定した状況ではなく、不安定な要素が存在しています。金利の差や不安定感の指標は、増加傾向にあります。失業保険申請件数も増加しているため、経済の成長は十分ではない可能性があります。",
   "economyStateFactCount": 5,
   "warnings": [],
   "highlights": [
     {
       "id": "etf-gdx",
       "name": "金鉱株 (GDX)",
-      "drawdown": 30.02,
-      "relativeStrength": 3.06,
+      "drawdown": 28.47,
+      "relativeStrength": 6.94,
       "hasBreakout": false,
       "signalCount": 2,
       "note": "金鉱株がSPYに対して相対的に強いことから注目に値する。"
@@ -16,11 +16,20 @@
     {
       "id": "etf-corn",
       "name": "コーン (CORN)",
-      "drawdown": 20.01,
-      "relativeStrength": 3.12,
+      "drawdown": 20.83,
+      "relativeStrength": 3.62,
       "hasBreakout": false,
       "signalCount": 2,
       "note": "コーンがSPYに対して相対的に強いことから注目に値する。"
+    },
+    {
+      "id": "etf-eido",
+      "name": "インドネシア (EIDO)",
+      "drawdown": 54.43,
+      "relativeStrength": 1.15,
+      "hasBreakout": false,
+      "signalCount": 2,
+      "note": "インドネシアがSPYに対して相対的に強いことから注目に値する。"
     }
   ]
 }
