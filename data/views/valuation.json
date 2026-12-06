@@ -8387,13 +8387,13 @@
     "correlation": {
       "halfYear": {
         "kind": "ok",
-        "r": -0.004951653708494923,
-        "n": 19
+        "r": 0.05461214707599646,
+        "n": 18
       },
       "oneYear": {
         "kind": "ok",
-        "r": -0.3855993520796108,
-        "n": 33
+        "r": -0.3781647301426059,
+        "n": 32
       },
       "all": {
         "kind": "ok",
@@ -16789,17 +16789,17 @@
         "date": "2026-12-04",
         "index": 26895.39,
         "forwardPe": null,
-        "trailingPe": 25.19,
+        "trailingPe": 25.25,
         "forwardEps": null,
-        "trailingEps": 1067.7010718539102,
-        "earningsYield": 3.969829297340214,
+        "trailingEps": 1065.1639603960396,
+        "earningsYield": 3.9603960396039604,
         "realRate": 2.97,
-        "yieldSpread": 0.9998292973402139,
-        "fairValue": 32651.408925196032,
+        "yieldSpread": 0.9903960396039602,
+        "fairValue": 32573.82141883913,
         "fairValueBasis": 26895.39,
-        "overvaluation": -21.40150756392092,
+        "overvaluation": -21.113028734066063,
         "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": true
+        "isTrailingEpsHigh": false
       }
     ],
     "baselines": {
@@ -16819,36 +16819,36 @@
     "correlation": {
       "halfYear": {
         "kind": "ok",
-        "r": -0.5592026139001783,
+        "r": -0.5577831399321914,
         "n": 16
       },
       "oneYear": {
         "kind": "ok",
-        "r": -0.5592026139001783,
+        "r": -0.5577831399321914,
         "n": 16
       },
       "all": {
         "kind": "ok",
-        "r": -0.5592026139001783,
+        "r": -0.5577831399321914,
         "n": 16
       }
     },
     "spreadDistribution": {
       "years": 5,
-      "mean": 0.7950108422169808,
-      "sd": 0.32822489663004273,
+      "mean": 0.794421263608465,
+      "sd": 0.3278407088479551,
       "n": 16,
-      "latest": 0.9998292973402139,
+      "latest": 0.9903960396039602,
       "latestPercentile": 71.875,
       "latestDate": "2026-12-04"
     },
     "forwardPeDistribution": null,
     "trailingPeDistribution": {
       "years": 5,
-      "mean": 28.885,
-      "sd": 3.015331933082437,
+      "mean": 28.88875,
+      "sd": 3.0104636962877773,
       "n": 16,
-      "latest": 25.19,
+      "latest": 25.25,
       "latestPercentile": 15.625,
       "latestDate": "2026-12-04"
     },

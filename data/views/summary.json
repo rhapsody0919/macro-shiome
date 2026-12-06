@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T09:56:42.021Z",
-  "economyState": "経済は安定した状況ではなく、不安定な要素が存在しています。金利の差や不安定感の指標は、増加傾向にあります。失業保険申請件数も増加しているため、経済の成長は十分ではない可能性があります。",
+  "generatedAt": "2026-12-06T09:38:36.523Z",
+  "economyState": "経済は、不安定な状態にあり、金融市場が緊張しています。利回り差や不安定感の指標は増加し、投資リスクが高まっています。雇用状況も悪化しているようです。",
   "economyStateFactCount": 5,
   "warnings": [],
   "highlights": [
@@ -11,7 +11,7 @@
       "relativeStrength": 6.94,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "金鉱株がSPYに対して相対的に強いことから注目に値する。"
+      "note": "金鉱株 (GDX) は、下落率が深い銘柄の一角であり、SPYに対して相対的に強い。"
     },
     {
       "id": "etf-corn",
@@ -20,7 +20,7 @@
       "relativeStrength": 3.62,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "コーンがSPYに対して相対的に強いことから注目に値する。"
+      "note": "コーン (CORN) は、下落率が深い銘柄の一角であり、SPYに対して相対的に強い。"
     },
     {
       "id": "etf-eido",
@@ -29,7 +29,7 @@
       "relativeStrength": 1.15,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "インドネシアがSPYに対して相対的に強いことから注目に値する。"
+      "note": "インドネシア (EIDO) は、下落率が深い銘柄の一角であり、SPYに対して相対的に強い。"
     }
   ]
 }
