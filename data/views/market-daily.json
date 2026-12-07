@@ -62686,5 +62686,29 @@
     "usdEur": null,
     "cnyUsd": null,
     "federalDebtPublic": 33.07
+  },
+  {
+    "date": "2026-12-07",
+    "vix": 18.46,
+    "dollarIndex": null,
+    "gold": 346.91,
+    "nominalRate": 5.08,
+    "breakeven": 2.11,
+    "realRate": 2.97,
+    "fedFundsRate": 3.89,
+    "termSpread": 0.22,
+    "hySpread": 3.48,
+    "igSpread": 0.93,
+    "twoYearRate": 4.86,
+    "sofr": 3.93,
+    "breakeven5y": 2.12,
+    "breakeven5y5y": 2.1,
+    "termSpread3m": 0.67,
+    "tbill3m": 4.22,
+    "nasdaqComposite": 2.58,
+    "djia": 5.85,
+    "usdEur": null,
+    "cnyUsd": null,
+    "federalDebtPublic": 33.07
   }
 ]
