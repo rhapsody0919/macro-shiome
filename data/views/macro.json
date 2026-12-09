@@ -19799,8 +19799,8 @@
   },
   {
     "date": "2026-11-27",
-    "vix": 23.81,
-    "usdjpy": 159.28,
+    "vix": 23.76,
+    "usdjpy": 159.52,
     "nominalRate": 4.94,
     "breakeven": 2.15,
     "realRate": 2.79,
@@ -19831,14 +19831,14 @@
     "tbill3m": 4.17,
     "nasdaqComposite": 3.94,
     "djia": 7.06,
-    "usdEur": 1.0894,
-    "cnyUsd": 6.6643,
+    "usdEur": 1.0939,
+    "cnyUsd": 6.6542,
     "federalDebtPublic": 33
   },
   {
     "date": "2026-12-04",
     "vix": 21.67,
-    "usdjpy": null,
+    "usdjpy": 160.55,
     "nominalRate": 5.01,
     "breakeven": 2.11,
     "realRate": 2.9,
@@ -19869,8 +19869,8 @@
     "tbill3m": 4.23,
     "nasdaqComposite": 2.9,
     "djia": 6.08,
-    "usdEur": null,
-    "cnyUsd": null,
+    "usdEur": 1.0841,
+    "cnyUsd": 6.6701,
     "federalDebtPublic": 33.05
   }
 ]
