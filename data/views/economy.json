@@ -12574,7 +12574,7 @@
       "newHomeSales": 680,
       "existingHomeSales": 3930000,
       "jpUnemploymentRate": 2.5,
-      "jpProducerPrice": 7.6,
+      "jpProducerPrice": 7.7,
       "jpCurrentAccount": 29105,
       "jpTradeBalance": -4852,
       "jpMoneyStock": 12964452,
@@ -12607,7 +12607,7 @@
       "jpNewJobRatio": 2.06,
       "jpJobRatio": 1.18,
       "jpExportPrice": 162.4,
-      "jpImportPrice": 194.1,
+      "jpImportPrice": 193.9,
       "jpDiLeading": 118.1,
       "jpDiCoincident": 118.3,
       "jpDiLagging": 112.3,
@@ -12682,7 +12682,7 @@
       "newHomeSales": 614,
       "existingHomeSales": 3970000,
       "jpUnemploymentRate": 2.4,
-      "jpProducerPrice": 6.8,
+      "jpProducerPrice": 6.9,
       "jpCurrentAccount": 18177,
       "jpTradeBalance": -7019,
       "jpMoneyStock": 12949049,
@@ -12714,7 +12714,7 @@
       "jpRealWage": 97.3,
       "jpNewJobRatio": 2.19,
       "jpJobRatio": 1.19,
-      "jpExportPrice": 163.5,
+      "jpExportPrice": 163.6,
       "jpImportPrice": 192.7,
       "jpDiLeading": 116.9,
       "jpDiCoincident": 118.8,
@@ -12788,9 +12788,9 @@
       "buildingPermits": 1297,
       "housingStarts": 1309,
       "newHomeSales": 701,
-      "existingHomeSales": 3750000,
+      "existingHomeSales": 3720000,
       "jpUnemploymentRate": 2.4,
-      "jpProducerPrice": 7.1,
+      "jpProducerPrice": 7.4,
       "jpCurrentAccount": 11834,
       "jpTradeBalance": -8963,
       "jpMoneyStock": 12912009,
@@ -12804,7 +12804,7 @@
       "jpBankLending": 6030837,
       "jpMonetaryBase": 5325717,
       "jpWorkingHours": 135.8,
-      "jpPublicWorks": null,
+      "jpPublicWorks": 2102494,
       "jpCpiCoreCore": 2.2,
       "jpInventoryRatio": 105.5,
       "jpTopix": 3965.07,
@@ -12822,8 +12822,8 @@
       "jpRealWage": 95.7,
       "jpNewJobRatio": 2.09,
       "jpJobRatio": 1.19,
-      "jpExportPrice": 165.3,
-      "jpImportPrice": 199,
+      "jpExportPrice": 165.5,
+      "jpImportPrice": 201.7,
       "jpDiLeading": 117.3,
       "jpDiCoincident": 119.2,
       "jpDiLagging": 112,
@@ -12857,7 +12857,7 @@
       "importPrice": null,
       "exportPrice": null,
       "producerPrice": null,
-      "cpi": null,
+      "cpi": 3.73,
       "pce": null,
       "copperPrice": null,
       "payrolls": 0.48,
@@ -12880,9 +12880,9 @@
       "quits": null,
       "layoffs": null,
       "weeklyHoursTotal": 34.4,
-      "cpiCore": null,
+      "cpiCore": 2.93,
       "pceCore": null,
-      "cpiRent": null,
+      "cpiRent": 3.03,
       "producerPriceAll": null,
       "capacityUtilization": null,
       "durableGoodsOrders": null,
@@ -12896,9 +12896,9 @@
       "buildingPermits": null,
       "housingStarts": null,
       "newHomeSales": null,
-      "existingHomeSales": null,
+      "existingHomeSales": 3490000,
       "jpUnemploymentRate": null,
-      "jpProducerPrice": null,
+      "jpProducerPrice": 7.7,
       "jpCurrentAccount": null,
       "jpTradeBalance": null,
       "jpMoneyStock": 12952985,
@@ -12930,8 +12930,8 @@
       "jpRealWage": null,
       "jpNewJobRatio": null,
       "jpJobRatio": null,
-      "jpExportPrice": null,
-      "jpImportPrice": null,
+      "jpExportPrice": 166,
+      "jpImportPrice": 207.2,
       "jpDiLeading": null,
       "jpDiCoincident": null,
       "jpDiLagging": null,
@@ -12957,8 +12957,8 @@
       "savingsRate": null,
       "personalSaving": null,
       "consumerSentiment": null,
-      "visaDiscretionary": null,
-      "visaNonDiscretionary": null
+      "visaDiscretionary": 100,
+      "visaNonDiscretionary": 99.42
     },
     {
       "month": "2026-12-01",
@@ -13029,9 +13029,9 @@
       "jpCpi": null,
       "jpSppi": null,
       "jpWatcherCurrent": null,
-      "jpBsiLarge": null,
-      "jpBsiMid": null,
-      "jpBsiSmall": null,
+      "jpBsiLarge": 5.3,
+      "jpBsiMid": 3.5,
+      "jpBsiSmall": -3.9,
       "jpTankanLargeMfg": null,
       "jpTankanLargeNonmfg": null,
       "jpWatcherOutlook": null,
@@ -13084,7 +13084,7 @@
     },
     {
       "indicatorId": "cpi",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "pce-price",
@@ -13180,7 +13180,7 @@
     },
     {
       "indicatorId": "cpi-core",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "pce-core",
@@ -13188,7 +13188,7 @@
     },
     {
       "indicatorId": "cpi-rent",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "producer-price-all",
@@ -13240,7 +13240,7 @@
     },
     {
       "indicatorId": "existing-home-sales",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-unemployment-rate",
@@ -13248,7 +13248,7 @@
     },
     {
       "indicatorId": "jp-producer-price",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-current-account",
@@ -13304,7 +13304,7 @@
     },
     {
       "indicatorId": "jp-public-works",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-10-01"
     },
     {
       "indicatorId": "jp-cpi-core-core",
@@ -13356,11 +13356,11 @@
     },
     {
       "indicatorId": "jp-export-price",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-import-price",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-di-leading",
@@ -13456,11 +13456,11 @@
     },
     {
       "indicatorId": "visa-discretionary-spending",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "visa-non-discretionary-spending",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     }
   ]
 }
