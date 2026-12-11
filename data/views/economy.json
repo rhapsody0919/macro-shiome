@@ -12947,7 +12947,7 @@
       "usTenYearMonthly": null,
       "jpTenYear": null,
       "deTenYear": null,
-      "federalDeficit": null,
+      "federalDeficit": -182577.7,
       "moneyStock": null,
       "treasuryAvgRate": 3.63,
       "treasuryAvgRateBills": 4.1,
@@ -13428,7 +13428,7 @@
     },
     {
       "indicatorId": "federal-deficit",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "money-stock",
