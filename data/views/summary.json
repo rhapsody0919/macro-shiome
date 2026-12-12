@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T17:20:05.760Z",
-  "economyState": "経済は不安定な状況にあるようで、金融市場の不安感は高まっています。金利の差や不安定性が増していることも指摘できます。失業保険の申請件数も増えており、雇用状況が悪化している可能性があります。",
+  "generatedAt": "2026-12-12T16:13:57.446Z",
+  "economyState": "経済は不安定な状況にあるようで、金融環境の変化や金利の差の変化が注目されている。金利の差や不安定感の指標が高い値を示しており、金融市場では不安定な要素が増えているようだ。失業保険申請の件数も増えているため、経済の状況は厳しくなっている。",
   "economyStateFactCount": 5,
   "warnings": [],
   "highlights": [
     {
       "id": "etf-gdx",
       "name": "金鉱株 (GDX)",
-      "drawdown": 31.33,
-      "relativeStrength": 5.4,
+      "drawdown": 31.92,
+      "relativeStrength": 5.06,
       "hasBreakout": false,
       "signalCount": 2,
       "note": null
@@ -16,8 +16,8 @@
     {
       "id": "etf-ung",
       "name": "天然ガス (UNG)",
-      "drawdown": 59.33,
-      "relativeStrength": 2.31,
+      "drawdown": 58.97,
+      "relativeStrength": 3.8,
       "hasBreakout": false,
       "signalCount": 2,
       "note": null
@@ -25,8 +25,8 @@
     {
       "id": "etf-corn",
       "name": "コーン (CORN)",
-      "drawdown": 22.97,
-      "relativeStrength": 3.5,
+      "drawdown": 23.11,
+      "relativeStrength": 3.89,
       "hasBreakout": false,
       "signalCount": 2,
       "note": null
@@ -34,8 +34,8 @@
     {
       "id": "etf-eido",
       "name": "インドネシア (EIDO)",
-      "drawdown": 55.99,
-      "relativeStrength": 0.27,
+      "drawdown": 55.91,
+      "relativeStrength": 1.03,
       "hasBreakout": false,
       "signalCount": 2,
       "note": null

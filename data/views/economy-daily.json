@@ -4187,7 +4187,7 @@
   {
     "date": "2020-02-17",
     "wti": 52.03,
-    "newJobPostings": 104.55
+    "newJobPostings": 104.56
   },
   {
     "date": "2020-02-18",
@@ -4297,7 +4297,7 @@
   {
     "date": "2020-03-18",
     "wti": 20.48,
-    "newJobPostings": 88.16
+    "newJobPostings": 88.17
   },
   {
     "date": "2020-03-19",
@@ -4577,7 +4577,7 @@
   {
     "date": "2020-06-04",
     "wti": 37.42,
-    "newJobPostings": 78.95
+    "newJobPostings": 78.96
   },
   {
     "date": "2020-06-05",
@@ -4652,7 +4652,7 @@
   {
     "date": "2020-06-25",
     "wti": 38.66,
-    "newJobPostings": 85.72
+    "newJobPostings": 85.73
   },
   {
     "date": "2020-06-26",
@@ -4967,7 +4967,7 @@
   {
     "date": "2020-09-22",
     "wti": 39.55,
-    "newJobPostings": 100.8
+    "newJobPostings": 100.81
   },
   {
     "date": "2020-09-23",
@@ -5127,12 +5127,12 @@
   {
     "date": "2020-11-05",
     "wti": 38.56,
-    "newJobPostings": 108.14
+    "newJobPostings": 108.15
   },
   {
     "date": "2020-11-06",
     "wti": 36.97,
-    "newJobPostings": 107.44
+    "newJobPostings": 107.45
   },
   {
     "date": "2020-11-09",
@@ -5277,7 +5277,7 @@
   {
     "date": "2020-12-17",
     "wti": 48.34,
-    "newJobPostings": 110.08
+    "newJobPostings": 110.09
   },
   {
     "date": "2020-12-18",
@@ -5372,7 +5372,7 @@
   {
     "date": "2021-01-13",
     "wti": 52.81,
-    "newJobPostings": 119.99
+    "newJobPostings": 120
   },
   {
     "date": "2021-01-14",
@@ -5652,7 +5652,7 @@
   {
     "date": "2021-04-01",
     "wti": 61.41,
-    "newJobPostings": 150.61
+    "newJobPostings": 150.62
   },
   {
     "date": "2021-04-02",
@@ -5737,7 +5737,7 @@
   {
     "date": "2021-04-26",
     "wti": 62.02,
-    "newJobPostings": 161.78
+    "newJobPostings": 161.79
   },
   {
     "date": "2021-04-27",
@@ -5807,7 +5807,7 @@
   {
     "date": "2021-05-14",
     "wti": 65.32,
-    "newJobPostings": 164.45
+    "newJobPostings": 164.46
   },
   {
     "date": "2021-05-17",
@@ -6152,7 +6152,7 @@
   {
     "date": "2021-08-19",
     "wti": 63.69,
-    "newJobPostings": 166.49
+    "newJobPostings": 166.5
   },
   {
     "date": "2021-08-20",
@@ -6552,7 +6552,7 @@
   {
     "date": "2021-12-09",
     "wti": 70.87,
-    "newJobPostings": 174.11
+    "newJobPostings": 174.12
   },
   {
     "date": "2021-12-10",
@@ -6607,7 +6607,7 @@
   {
     "date": "2021-12-24",
     "wti": 73.89,
-    "newJobPostings": 172.91
+    "newJobPostings": 172.92
   },
   {
     "date": "2021-12-27",
@@ -6727,7 +6727,7 @@
   {
     "date": "2022-01-27",
     "wti": 87.61,
-    "newJobPostings": 175.73
+    "newJobPostings": 175.74
   },
   {
     "date": "2022-01-28",
@@ -6837,7 +6837,7 @@
   {
     "date": "2022-02-28",
     "wti": 96.13,
-    "newJobPostings": 178.69
+    "newJobPostings": 178.7
   },
   {
     "date": "2022-03-01",
@@ -6977,7 +6977,7 @@
   {
     "date": "2022-04-07",
     "wti": 96.05,
-    "newJobPostings": 175.27
+    "newJobPostings": 175.28
   },
   {
     "date": "2022-04-08",
@@ -7052,7 +7052,7 @@
   {
     "date": "2022-04-28",
     "wti": 105.47,
-    "newJobPostings": 177.8
+    "newJobPostings": 177.81
   },
   {
     "date": "2022-04-29",
@@ -7192,12 +7192,12 @@
   {
     "date": "2022-06-07",
     "wti": 119.55,
-    "newJobPostings": 167.29
+    "newJobPostings": 167.3
   },
   {
     "date": "2022-06-08",
     "wti": 121.94,
-    "newJobPostings": 170.05
+    "newJobPostings": 170.06
   },
   {
     "date": "2022-06-09",
@@ -7337,7 +7337,7 @@
   {
     "date": "2022-07-18",
     "wti": 104.48,
-    "newJobPostings": 173.56
+    "newJobPostings": 173.57
   },
   {
     "date": "2022-07-19",
@@ -7352,7 +7352,7 @@
   {
     "date": "2022-07-21",
     "wti": 98.44,
-    "newJobPostings": 173.66
+    "newJobPostings": 173.67
   },
   {
     "date": "2022-07-22",
@@ -7437,7 +7437,7 @@
   {
     "date": "2022-08-15",
     "wti": 92.24,
-    "newJobPostings": 170.91
+    "newJobPostings": 170.92
   },
   {
     "date": "2022-08-16",
@@ -7487,7 +7487,7 @@
   {
     "date": "2022-08-29",
     "wti": 97.4,
-    "newJobPostings": 172.65
+    "newJobPostings": 172.66
   },
   {
     "date": "2022-08-30",
@@ -7577,7 +7577,7 @@
   {
     "date": "2022-09-22",
     "wti": 84.02,
-    "newJobPostings": 170.88
+    "newJobPostings": 170.89
   },
   {
     "date": "2022-09-23",
@@ -7617,7 +7617,7 @@
   {
     "date": "2022-10-04",
     "wti": 86.87,
-    "newJobPostings": 164.6
+    "newJobPostings": 164.61
   },
   {
     "date": "2022-10-05",
@@ -7787,7 +7787,7 @@
   {
     "date": "2022-11-21",
     "wti": 79.74,
-    "newJobPostings": 164.1
+    "newJobPostings": 164.11
   },
   {
     "date": "2022-11-22",
@@ -7942,7 +7942,7 @@
   {
     "date": "2023-01-03",
     "wti": 76.87,
-    "newJobPostings": 154.47
+    "newJobPostings": 154.48
   },
   {
     "date": "2023-01-04",
@@ -7957,7 +7957,7 @@
   {
     "date": "2023-01-06",
     "wti": 73.77,
-    "newJobPostings": 150.78
+    "newJobPostings": 150.79
   },
   {
     "date": "2023-01-09",
@@ -8302,7 +8302,7 @@
   {
     "date": "2023-04-13",
     "wti": 82.16,
-    "newJobPostings": 151.71
+    "newJobPostings": 151.72
   },
   {
     "date": "2023-04-14",
@@ -8542,7 +8542,7 @@
   {
     "date": "2023-06-20",
     "wti": 70.94,
-    "newJobPostings": 150.17
+    "newJobPostings": 150.18
   },
   {
     "date": "2023-06-21",
@@ -8607,7 +8607,7 @@
   {
     "date": "2023-07-07",
     "wti": 73.91,
-    "newJobPostings": 134.84
+    "newJobPostings": 134.85
   },
   {
     "date": "2023-07-10",
@@ -8647,7 +8647,7 @@
   {
     "date": "2023-07-19",
     "wti": 75.4,
-    "newJobPostings": 154.32
+    "newJobPostings": 154.33
   },
   {
     "date": "2023-07-20",
@@ -8657,7 +8657,7 @@
   {
     "date": "2023-07-21",
     "wti": 77.06,
-    "newJobPostings": 151.81
+    "newJobPostings": 151.82
   },
   {
     "date": "2023-07-24",
@@ -8817,7 +8817,7 @@
   {
     "date": "2023-09-05",
     "wti": 86.74,
-    "newJobPostings": 143.84
+    "newJobPostings": 143.85
   },
   {
     "date": "2023-09-06",
@@ -8912,7 +8912,7 @@
   {
     "date": "2023-10-02",
     "wti": 88.81,
-    "newJobPostings": 145.86
+    "newJobPostings": 145.87
   },
   {
     "date": "2023-10-03",
@@ -9047,7 +9047,7 @@
   {
     "date": "2023-11-08",
     "wti": 75.85,
-    "newJobPostings": 145.33
+    "newJobPostings": 145.34
   },
   {
     "date": "2023-11-09",
@@ -9077,7 +9077,7 @@
   {
     "date": "2023-11-16",
     "wti": 73.5,
-    "newJobPostings": 143.12
+    "newJobPostings": 143.13
   },
   {
     "date": "2023-11-17",
@@ -9172,7 +9172,7 @@
   {
     "date": "2023-12-13",
     "wti": 69.09,
-    "newJobPostings": 141.75
+    "newJobPostings": 141.76
   },
   {
     "date": "2023-12-14",
@@ -9197,7 +9197,7 @@
   {
     "date": "2023-12-20",
     "wti": 73.87,
-    "newJobPostings": 137.49
+    "newJobPostings": 137.5
   },
   {
     "date": "2023-12-21",
@@ -9997,7 +9997,7 @@
   {
     "date": "2024-07-31",
     "wti": 79.36,
-    "newJobPostings": 123.02
+    "newJobPostings": 123.03
   },
   {
     "date": "2024-08-01",
@@ -10072,7 +10072,7 @@
   {
     "date": "2024-08-21",
     "wti": 72.76,
-    "newJobPostings": 117.95
+    "newJobPostings": 117.96
   },
   {
     "date": "2024-08-22",
@@ -10272,7 +10272,7 @@
   {
     "date": "2024-10-16",
     "wti": 70.97,
-    "newJobPostings": 112.91
+    "newJobPostings": 112.92
   },
   {
     "date": "2024-10-17",
@@ -10297,7 +10297,7 @@
   {
     "date": "2024-10-23",
     "wti": 71.37,
-    "newJobPostings": 116.53
+    "newJobPostings": 116.54
   },
   {
     "date": "2024-10-24",
@@ -10347,7 +10347,7 @@
   {
     "date": "2024-11-06",
     "wti": 71.98,
-    "newJobPostings": 109.11
+    "newJobPostings": 109.12
   },
   {
     "date": "2024-11-07",
@@ -10807,7 +10807,7 @@
   {
     "date": "2025-03-14",
     "wti": 67.43,
-    "newJobPostings": 105.68
+    "newJobPostings": 105.69
   },
   {
     "date": "2025-03-17",
@@ -11287,7 +11287,7 @@
   {
     "date": "2025-07-28",
     "wti": 67.81,
-    "newJobPostings": 108.76
+    "newJobPostings": 108.77
   },
   {
     "date": "2025-07-29",
@@ -11712,7 +11712,7 @@
   {
     "date": "2025-11-24",
     "wti": 59.11,
-    "newJobPostings": 102.29
+    "newJobPostings": 102.3
   },
   {
     "date": "2025-11-25",
@@ -12122,7 +12122,7 @@
   {
     "date": "2026-03-18",
     "wti": 96.12,
-    "newJobPostings": 101.6
+    "newJobPostings": 101.61
   },
   {
     "date": "2026-03-19",
@@ -12182,7 +12182,7 @@
   {
     "date": "2026-04-03",
     "wti": 113.23,
-    "newJobPostings": 100.51
+    "newJobPostings": 100.52
   },
   {
     "date": "2026-04-06",
@@ -12342,7 +12342,7 @@
   {
     "date": "2026-05-19",
     "wti": 112.09,
-    "newJobPostings": 103.26
+    "newJobPostings": 103.27
   },
   {
     "date": "2026-05-20",
@@ -12447,12 +12447,12 @@
   {
     "date": "2026-06-17",
     "wti": 80.65,
-    "newJobPostings": 98.6
+    "newJobPostings": 98.61
   },
   {
     "date": "2026-06-18",
     "wti": 80.35,
-    "newJobPostings": 98.84
+    "newJobPostings": 98.85
   },
   {
     "date": "2026-06-19",
@@ -12527,7 +12527,7 @@
   {
     "date": "2026-07-09",
     "wti": 73.15,
-    "newJobPostings": 95.52
+    "newJobPostings": 95.53
   },
   {
     "date": "2026-07-10",
@@ -12627,7 +12627,7 @@
   {
     "date": "2026-08-06",
     "wti": 78.88,
-    "newJobPostings": 95.29
+    "newJobPostings": 95.3
   },
   {
     "date": "2026-08-07",
@@ -12637,12 +12637,12 @@
   {
     "date": "2026-08-10",
     "wti": 83.76,
-    "newJobPostings": 95.4
+    "newJobPostings": 95.41
   },
   {
     "date": "2026-08-11",
     "wti": 84.77,
-    "newJobPostings": 95.59
+    "newJobPostings": 95.6
   },
   {
     "date": "2026-08-12",
@@ -12852,7 +12852,7 @@
   {
     "date": "2026-10-08",
     "wti": 98.26,
-    "newJobPostings": 95.37
+    "newJobPostings": 95.38
   },
   {
     "date": "2026-10-09",
@@ -12987,101 +12987,101 @@
   {
     "date": "2026-11-16",
     "wti": 89.24,
-    "newJobPostings": 93.29
+    "newJobPostings": 91.16
   },
   {
     "date": "2026-11-17",
     "wti": 89.53,
-    "newJobPostings": 93.29
+    "newJobPostings": 90.92
   },
   {
     "date": "2026-11-18",
     "wti": 86.81,
-    "newJobPostings": 93.29
+    "newJobPostings": 90.73
   },
   {
     "date": "2026-11-19",
     "wti": 86.78,
-    "newJobPostings": 93.29
+    "newJobPostings": 90.87
   },
   {
     "date": "2026-11-20",
     "wti": 87.59,
-    "newJobPostings": 93.29
+    "newJobPostings": 91.41
   },
   {
     "date": "2026-11-23",
     "wti": 81.42,
-    "newJobPostings": null
+    "newJobPostings": 93.72
   },
   {
     "date": "2026-11-24",
     "wti": 82.24,
-    "newJobPostings": null
+    "newJobPostings": 94.25
   },
   {
     "date": "2026-11-25",
     "wti": 84.02,
-    "newJobPostings": null
+    "newJobPostings": 94.48
   },
   {
     "date": "2026-11-26",
     "wti": 84.02,
-    "newJobPostings": null
+    "newJobPostings": 96.03
   },
   {
     "date": "2026-11-27",
     "wti": 83.44,
-    "newJobPostings": null
+    "newJobPostings": 94.97
   },
   {
     "date": "2026-11-30",
     "wti": 82.77,
-    "newJobPostings": null
+    "newJobPostings": 90.4
   },
   {
     "date": "2026-12-01",
     "wti": 86.72,
-    "newJobPostings": null
+    "newJobPostings": 87.92
   },
   {
     "date": "2026-12-02",
     "wti": 87.39,
-    "newJobPostings": null
+    "newJobPostings": 85.85
   },
   {
     "date": "2026-12-03",
     "wti": 84.71,
-    "newJobPostings": null
+    "newJobPostings": 81.66
   },
   {
     "date": "2026-12-04",
     "wti": 85.15,
-    "newJobPostings": null
+    "newJobPostings": 81.14
   },
   {
     "date": "2026-12-07",
     "wti": 83.58,
-    "newJobPostings": null
+    "newJobPostings": 81.14
   },
   {
     "date": "2026-12-08",
     "wti": 84.21,
-    "newJobPostings": null
+    "newJobPostings": 81.14
   },
   {
     "date": "2026-12-09",
     "wti": 84.21,
-    "newJobPostings": null
+    "newJobPostings": 81.14
   },
   {
     "date": "2026-12-10",
     "wti": 84.21,
-    "newJobPostings": null
+    "newJobPostings": 81.14
   },
   {
     "date": "2026-12-11",
     "wti": 84.21,
-    "newJobPostings": null
+    "newJobPostings": 81.14
   }
 ]
