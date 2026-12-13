@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T16:13:57.446Z",
-  "economyState": "経済は不安定な状況にあるようで、金融環境の変化や金利の差の変化が注目されている。金利の差や不安定感の指標が高い値を示しており、金融市場では不安定な要素が増えているようだ。失業保険申請の件数も増えているため、経済の状況は厳しくなっている。",
-  "economyStateFactCount": 5,
+  "generatedAt": "2026-12-13T15:12:30.919Z",
+  "economyState": null,
+  "economyStateFactCount": 0,
   "warnings": [],
   "highlights": [
     {
@@ -11,7 +11,7 @@
       "relativeStrength": 5.06,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "金鉱株は、特定の市場状況下でSPYよりも強いパフォーマンスを示している。"
     },
     {
       "id": "etf-ung",
@@ -20,7 +20,7 @@
       "relativeStrength": 3.8,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "天然ガスは、特定の市場状況下でSPYよりも強いパフォーマンスを示している。"
     },
     {
       "id": "etf-corn",
@@ -29,7 +29,7 @@
       "relativeStrength": 3.89,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "コーンは、特定の市場状況下でSPYよりも強いパフォーマンスを示している。"
     },
     {
       "id": "etf-eido",
@@ -38,7 +38,7 @@
       "relativeStrength": 1.03,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "インドネシアは、特定の市場状況下でSPYよりも強いパフォーマンスを示している。"
     }
   ]
 }
