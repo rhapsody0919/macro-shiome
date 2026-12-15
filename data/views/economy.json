@@ -12424,7 +12424,7 @@
       "month": "2026-07-01",
       "importPrice": 6.09,
       "exportPrice": 8.12,
-      "producerPrice": 4.84,
+      "producerPrice": 4.89,
       "cpi": 3.3,
       "pce": 3.37,
       "copperPrice": 13542.82,
@@ -12451,7 +12451,7 @@
       "cpiCore": 2.47,
       "pceCore": 3,
       "cpiRent": 2.86,
-      "producerPriceAll": 8.57,
+      "producerPriceAll": 8.59,
       "capacityUtilization": 77.05,
       "durableGoodsOrders": 11.77,
       "businessInventories": 4.34,
@@ -12532,7 +12532,7 @@
       "month": "2026-08-01",
       "importPrice": 6.81,
       "exportPrice": 9.15,
-      "producerPrice": 5.46,
+      "producerPrice": 5.51,
       "cpi": 3.35,
       "pce": 3.46,
       "copperPrice": 14331.26,
@@ -12559,7 +12559,7 @@
       "cpiCore": 2.45,
       "pceCore": 3.05,
       "cpiRent": 2.75,
-      "producerPriceAll": 9.7,
+      "producerPriceAll": 9.76,
       "capacityUtilization": 76.84,
       "durableGoodsOrders": 8.67,
       "businessInventories": 4.89,
@@ -12640,7 +12640,7 @@
       "month": "2026-09-01",
       "importPrice": 8.1,
       "exportPrice": 11.76,
-      "producerPrice": 6.29,
+      "producerPrice": 6.35,
       "cpi": 3.72,
       "pce": 3.67,
       "copperPrice": 14473.06,
@@ -12667,7 +12667,7 @@
       "cpiCore": 2.57,
       "pceCore": 3.14,
       "cpiRent": 2.78,
-      "producerPriceAll": 12.37,
+      "producerPriceAll": 12.5,
       "capacityUtilization": 77.2,
       "durableGoodsOrders": 10.15,
       "businessInventories": 5.15,
@@ -12748,7 +12748,7 @@
       "month": "2026-10-01",
       "importPrice": null,
       "exportPrice": null,
-      "producerPrice": 6.52,
+      "producerPrice": 6.31,
       "cpi": null,
       "pce": 3.84,
       "copperPrice": 14507.97,
@@ -12775,7 +12775,7 @@
       "cpiCore": null,
       "pceCore": 3.26,
       "cpiRent": null,
-      "producerPriceAll": 12.79,
+      "producerPriceAll": 13.34,
       "capacityUtilization": 76.76,
       "durableGoodsOrders": 12.77,
       "businessInventories": null,
@@ -12856,7 +12856,7 @@
       "month": "2026-11-01",
       "importPrice": null,
       "exportPrice": null,
-      "producerPrice": null,
+      "producerPrice": 5.74,
       "cpi": 3.73,
       "pce": null,
       "copperPrice": null,
@@ -12883,7 +12883,7 @@
       "cpiCore": 2.93,
       "pceCore": null,
       "cpiRent": 3.03,
-      "producerPriceAll": null,
+      "producerPriceAll": 11.06,
       "capacityUtilization": null,
       "durableGoodsOrders": null,
       "businessInventories": null,
@@ -13032,8 +13032,8 @@
       "jpBsiLarge": 5.3,
       "jpBsiMid": 3.5,
       "jpBsiSmall": -3.9,
-      "jpTankanLargeMfg": null,
-      "jpTankanLargeNonmfg": null,
+      "jpTankanLargeMfg": 27,
+      "jpTankanLargeNonmfg": 36,
       "jpWatcherOutlook": null,
       "jpRealWage": null,
       "jpNewJobRatio": null,
@@ -13049,7 +13049,7 @@
       "jpHousingStartsRented": null,
       "jobOpenings": null,
       "bidToCover": null,
-      "nyFedSurvey": null,
+      "nyFedSurvey": 15.9,
       "phillyFedSurvey": null,
       "sp500Yoy": 8.68,
       "usTenYearMonthly": null,
@@ -13080,7 +13080,7 @@
     },
     {
       "indicatorId": "producer-price",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "cpi",
@@ -13192,7 +13192,7 @@
     },
     {
       "indicatorId": "producer-price-all",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "capacity-utilization",
@@ -13380,11 +13380,11 @@
     },
     {
       "indicatorId": "jp-tankan-large-mfg",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-12-01"
     },
     {
       "indicatorId": "jp-tankan-large-nonmfg",
-      "latestMonth": "2026-09-01"
+      "latestMonth": "2026-12-01"
     },
     {
       "indicatorId": "jp-housing-starts",
@@ -13408,7 +13408,7 @@
     },
     {
       "indicatorId": "ny-fed-survey",
-      "latestMonth": "2026-11-01"
+      "latestMonth": "2026-12-01"
     },
     {
       "indicatorId": "philly-fed-survey",
