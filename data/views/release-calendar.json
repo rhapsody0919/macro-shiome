@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T20:58:07.117Z",
+  "generatedAt": "2026-12-16T12:58:07.289Z",
   "entries": [
     {
       "label": "Standard & Poors",
       "indicatorIds": [
         "sp500"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": "2026-12-16",
       "source": "fred"
     },
     {
@@ -15,7 +15,7 @@
         "nasdaq100",
         "nasdaq-composite"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": "2026-12-16",
       "source": "fred"
     },
     {
@@ -27,7 +27,7 @@
         "dgs2",
         "tbill-3m"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": "2026-12-16",
       "source": "fred"
     },
     {
@@ -39,7 +39,7 @@
         "breakeven-5y5y",
         "term-spread-3m"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": "2026-12-16",
       "source": "fred"
     },
     {
@@ -47,7 +47,7 @@
       "indicatorIds": [
         "vix"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": "2026-12-16",
       "source": "fred"
     },
     {
@@ -76,7 +76,7 @@
         "producer-price",
         "producer-price-all"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": null,
       "source": "fred"
     },
     {
@@ -225,7 +225,7 @@
         "hy-spread",
         "ig-spread"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": "2026-12-16",
       "source": "fred"
     },
     {
@@ -292,7 +292,7 @@
       "indicatorIds": [
         "ny-fed-survey"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": null,
       "source": "fred"
     },
     {
@@ -310,7 +310,7 @@
         "de-10y",
         "us-10y-monthly"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": null,
       "source": "fred"
     },
     {
@@ -318,7 +318,7 @@
       "indicatorIds": [
         "nikkei225"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": "2026-12-16",
       "source": "fred"
     },
     {
@@ -342,7 +342,7 @@
       "indicatorIds": [
         "sofr"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": "2026-12-16",
       "source": "fred"
     },
     {
@@ -398,7 +398,7 @@
       "indicatorIds": [
         "djia"
       ],
-      "nextReleaseDate": "2026-12-15",
+      "nextReleaseDate": "2026-12-16",
       "source": "fred"
     },
     {

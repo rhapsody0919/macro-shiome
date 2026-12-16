@@ -9,8 +9,8 @@
       "group": "major",
       "high": 779.09,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 11.59
+        "date": "2026-12-16",
+        "drawdown": 11.62
       },
       "points": [
         {
@@ -2147,11 +2147,15 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 11.59
+          "drawdown": 11.62
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 11.62
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "value": 0
       },
       "relativeStrengthPoints": [
@@ -4290,6 +4294,10 @@
         {
           "date": "2026-12-15",
           "value": 0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0
         }
       ]
     },
@@ -4299,8 +4307,8 @@
       "group": "major",
       "high": 759.66,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 17.45
+        "date": "2026-12-16",
+        "drawdown": 17.52
       },
       "points": [
         {
@@ -6437,12 +6445,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 17.45
+          "drawdown": 17.52
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 17.52
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -6.01
+        "date": "2026-12-16",
+        "value": -6.07
       },
       "relativeStrengthPoints": [
         {
@@ -8579,7 +8591,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -6.01
+          "value": -6.07
+        },
+        {
+          "date": "2026-12-16",
+          "value": -6.07
         }
       ]
     },
@@ -8589,8 +8605,8 @@
       "group": "major",
       "high": 384.3,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 11.42
+        "date": "2026-12-16",
+        "drawdown": 11.46
       },
       "points": [
         {
@@ -10727,12 +10743,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 11.42
+          "drawdown": 11.46
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 11.46
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 0.24
+        "date": "2026-12-16",
+        "value": 0.22
       },
       "relativeStrengthPoints": [
         {
@@ -12869,7 +12889,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 0.24
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.22
         }
       ]
     },
@@ -12879,8 +12903,8 @@
       "group": "major",
       "high": 252.7,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 7.78
+        "date": "2026-12-16",
+        "drawdown": 7.79
       },
       "points": [
         {
@@ -15017,12 +15041,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 7.78
+          "drawdown": 7.79
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 7.79
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 7.19
+        "date": "2026-12-16",
+        "value": 7.21
       },
       "relativeStrengthPoints": [
         {
@@ -17159,7 +17187,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 7.19
+          "value": 7.21
+        },
+        {
+          "date": "2026-12-16",
+          "value": 7.21
         }
       ]
     },
@@ -17169,8 +17201,8 @@
       "group": "major",
       "high": 495.9,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 31.6
+        "date": "2026-12-16",
+        "drawdown": 31.61
       },
       "points": [
         {
@@ -19307,11 +19339,15 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 31.6
+          "drawdown": 31.61
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 31.61
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "value": -8.36
       },
       "relativeStrengthPoints": [
@@ -21450,6 +21486,10 @@
         {
           "date": "2026-12-15",
           "value": -8.36
+        },
+        {
+          "date": "2026-12-16",
+          "value": -8.36
         }
       ]
     },
@@ -21459,8 +21499,8 @@
       "group": "major",
       "high": 115.84,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 33.97
+        "date": "2026-12-16",
+        "drawdown": 33.99
       },
       "points": [
         {
@@ -23597,11 +23637,15 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 33.97
+          "drawdown": 33.99
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 33.99
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "value": 4.35
       },
       "relativeStrengthPoints": [
@@ -25740,6 +25784,10 @@
         {
           "date": "2026-12-15",
           "value": 4.35
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.35
         }
       ]
     },
@@ -25749,8 +25797,8 @@
       "group": "major",
       "high": 63.41,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 16.67
+        "date": "2026-12-16",
+        "drawdown": 16.7
       },
       "points": [
         {
@@ -27887,12 +27935,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 16.67
+          "drawdown": 16.7
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 16.7
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 4.79
+        "date": "2026-12-16",
+        "value": 4.78
       },
       "relativeStrengthPoints": [
         {
@@ -30029,7 +30081,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 4.79
+          "value": 4.78
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.78
         }
       ]
     },
@@ -30039,8 +30095,8 @@
       "group": "major",
       "high": 100.95,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 6.3
+        "date": "2026-12-16",
+        "drawdown": 6.27
       },
       "points": [
         {
@@ -32177,12 +32233,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 6.3
+          "drawdown": 6.27
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 6.27
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 6.34
+        "date": "2026-12-16",
+        "value": 6.4
       },
       "relativeStrengthPoints": [
         {
@@ -34319,7 +34379,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 6.34
+          "value": 6.4
+        },
+        {
+          "date": "2026-12-16",
+          "value": 6.4
         }
       ]
     },
@@ -34329,8 +34393,8 @@
       "group": "major",
       "high": 305.09,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 15.93
+        "date": "2026-12-16",
+        "drawdown": 15.9
       },
       "points": [
         {
@@ -36467,12 +36531,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 15.93
+          "drawdown": 15.9
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 15.9
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -3.11
+        "date": "2026-12-16",
+        "value": -3.05
       },
       "relativeStrengthPoints": [
         {
@@ -38609,7 +38677,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -3.11
+          "value": -3.05
+        },
+        {
+          "date": "2026-12-16",
+          "value": -3.05
         }
       ]
     },
@@ -38619,8 +38691,8 @@
       "group": "sector",
       "high": 129.8,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 23.57
+        "date": "2026-12-16",
+        "drawdown": 23.62
       },
       "points": [
         {
@@ -40757,12 +40829,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 23.57
+          "drawdown": 23.62
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 23.62
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -9.19
+        "date": "2026-12-16",
+        "value": -9.23
       },
       "relativeStrengthPoints": [
         {
@@ -42899,7 +42975,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -9.19
+          "value": -9.23
+        },
+        {
+          "date": "2026-12-16",
+          "value": -9.23
         }
       ]
     },
@@ -42909,8 +42989,8 @@
       "group": "sector",
       "high": 412.7,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 9.09
+        "date": "2026-12-16",
+        "drawdown": 9.17
       },
       "points": [
         {
@@ -45047,12 +45127,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 9.09
+          "drawdown": 9.17
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 9.17
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 4.32
+        "date": "2026-12-16",
+        "value": 4.26
       },
       "relativeStrengthPoints": [
         {
@@ -47189,7 +47273,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 4.32
+          "value": 4.26
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.26
         }
       ]
     },
@@ -47199,8 +47287,8 @@
       "group": "sector",
       "high": 143.44,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 11.5
+        "date": "2026-12-16",
+        "drawdown": 11.48
       },
       "points": [
         {
@@ -49337,12 +49425,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 11.5
+          "drawdown": 11.48
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 11.48
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 6.95
+        "date": "2026-12-16",
+        "value": 6.99
       },
       "relativeStrengthPoints": [
         {
@@ -51479,7 +51571,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 6.95
+          "value": 6.99
+        },
+        {
+          "date": "2026-12-16",
+          "value": 6.99
         }
       ]
     },
@@ -51489,8 +51585,8 @@
       "group": "sector",
       "high": 351.23,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 6.72
+        "date": "2026-12-16",
+        "drawdown": 6.73
       },
       "points": [
         {
@@ -53627,12 +53723,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 6.72
+          "drawdown": 6.73
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 6.73
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 24.11
+        "date": "2026-12-16",
+        "value": 24.13
       },
       "relativeStrengthPoints": [
         {
@@ -55769,7 +55869,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 24.11
+          "value": 24.13
+        },
+        {
+          "date": "2026-12-16",
+          "value": 24.13
         }
       ]
     },
@@ -55779,8 +55883,8 @@
       "group": "sector",
       "high": 244.13,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 14.09
+        "date": "2026-12-16",
+        "drawdown": 14.08
       },
       "points": [
         {
@@ -57917,12 +58021,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 14.09
+          "drawdown": 14.08
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 14.08
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -0.2
+        "date": "2026-12-16",
+        "value": -0.16
       },
       "relativeStrengthPoints": [
         {
@@ -60059,7 +60167,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -0.2
+          "value": -0.16
+        },
+        {
+          "date": "2026-12-16",
+          "value": -0.16
         }
       ]
     },
@@ -60069,8 +60181,8 @@
       "group": "sector",
       "high": 195.46,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 19.37
+        "date": "2026-12-16",
+        "drawdown": 19.35
       },
       "points": [
         {
@@ -62207,12 +62319,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 19.37
+          "drawdown": 19.35
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 19.35
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 2.86
+        "date": "2026-12-16",
+        "value": 2.92
       },
       "relativeStrengthPoints": [
         {
@@ -64349,7 +64465,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 2.86
+          "value": 2.92
+        },
+        {
+          "date": "2026-12-16",
+          "value": 2.92
         }
       ]
     },
@@ -64359,8 +64479,8 @@
       "group": "sector",
       "high": 253.08,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 5.06
+        "date": "2026-12-16",
+        "drawdown": 5.07
       },
       "points": [
         {
@@ -66497,12 +66617,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 5.06
+          "drawdown": 5.07
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 5.07
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 14.51
+        "date": "2026-12-16",
+        "value": 14.54
       },
       "relativeStrengthPoints": [
         {
@@ -68639,7 +68763,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 14.51
+          "value": 14.54
+        },
+        {
+          "date": "2026-12-16",
+          "value": 14.54
         }
       ]
     },
@@ -68649,8 +68777,8 @@
       "group": "sector",
       "high": 205.87,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 12.13
+        "date": "2026-12-16",
+        "drawdown": 12.19
       },
       "points": [
         {
@@ -70787,12 +70915,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 12.13
+          "drawdown": 12.19
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 12.19
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 2.86
+        "date": "2026-12-16",
+        "value": 2.81
       },
       "relativeStrengthPoints": [
         {
@@ -72929,7 +73061,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 2.86
+          "value": 2.81
+        },
+        {
+          "date": "2026-12-16",
+          "value": 2.81
         }
       ]
     },
@@ -72939,8 +73075,8 @@
       "group": "commodity",
       "high": 169.53,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 24.84
+        "date": "2026-12-16",
+        "drawdown": 24.86
       },
       "points": [
         {
@@ -75077,11 +75213,15 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 24.84
+          "drawdown": 24.86
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 24.86
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "value": 1.19
       },
       "relativeStrengthPoints": [
@@ -77220,6 +77360,10 @@
         {
           "date": "2026-12-15",
           "value": 1.19
+        },
+        {
+          "date": "2026-12-16",
+          "value": 1.19
         }
       ]
     },
@@ -77229,8 +77373,8 @@
       "group": "commodity",
       "high": 27.44,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 60.39
+        "date": "2026-12-16",
+        "drawdown": 60.46
       },
       "points": [
         {
@@ -79367,12 +79511,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 60.39
+          "drawdown": 60.46
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 60.46
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 2.61
+        "date": "2026-12-16",
+        "value": 2.45
       },
       "relativeStrengthPoints": [
         {
@@ -81509,7 +81657,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 2.61
+          "value": 2.45
+        },
+        {
+          "date": "2026-12-16",
+          "value": 2.45
         }
       ]
     },
@@ -81519,8 +81671,8 @@
       "group": "commodity",
       "high": 96.94,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 39.61
+        "date": "2026-12-16",
+        "drawdown": 39.67
       },
       "points": [
         {
@@ -83657,12 +83809,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 39.61
+          "drawdown": 39.67
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 39.67
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -22.71
+        "date": "2026-12-16",
+        "value": -22.77
       },
       "relativeStrengthPoints": [
         {
@@ -85799,7 +85955,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -22.71
+          "value": -22.77
+        },
+        {
+          "date": "2026-12-16",
+          "value": -22.77
         }
       ]
     },
@@ -85809,8 +85969,8 @@
       "group": "commodity",
       "high": 113.57,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 21.74
+        "date": "2026-12-16",
+        "drawdown": 21.94
       },
       "points": [
         {
@@ -87947,12 +88107,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 21.74
+          "drawdown": 21.94
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 21.94
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -10.3
+        "date": "2026-12-16",
+        "value": -10.5
       },
       "relativeStrengthPoints": [
         {
@@ -90089,7 +90253,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -10.3
+          "value": -10.5
+        },
+        {
+          "date": "2026-12-16",
+          "value": -10.5
         }
       ]
     },
@@ -90099,8 +90267,8 @@
       "group": "commodity",
       "high": 110.63,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 60.16
+        "date": "2026-12-16",
+        "drawdown": 60.19
       },
       "points": [
         {
@@ -92237,12 +92405,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 60.16
+          "drawdown": 60.19
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 60.19
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -45.88
+        "date": "2026-12-16",
+        "value": -45.92
       },
       "relativeStrengthPoints": [
         {
@@ -94379,7 +94551,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -45.88
+          "value": -45.92
+        },
+        {
+          "date": "2026-12-16",
+          "value": -45.92
         }
       ]
     },
@@ -94389,8 +94565,8 @@
       "group": "commodity",
       "high": 21.94,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 23.43
+        "date": "2026-12-16",
+        "drawdown": 23.47
       },
       "points": [
         {
@@ -96527,12 +96703,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 23.43
+          "drawdown": 23.47
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 23.47
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 5.94
+        "date": "2026-12-16",
+        "value": 5.91
       },
       "relativeStrengthPoints": [
         {
@@ -98669,7 +98849,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 5.94
+          "value": 5.91
+        },
+        {
+          "date": "2026-12-16",
+          "value": 5.91
         }
       ]
     },
@@ -98679,7 +98863,7 @@
       "group": "commodity",
       "high": 28,
       "latest": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "drawdown": 27.29
       },
       "points": [
@@ -100818,11 +101002,15 @@
         {
           "date": "2026-12-15",
           "drawdown": 27.29
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 27.29
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -2.23
+        "date": "2026-12-16",
+        "value": -2.2
       },
       "relativeStrengthPoints": [
         {
@@ -102959,7 +103147,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -2.23
+          "value": -2.2
+        },
+        {
+          "date": "2026-12-16",
+          "value": -2.2
         }
       ]
     },
@@ -102969,8 +103161,8 @@
       "group": "country",
       "high": 71.21,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 23.02
+        "date": "2026-12-16",
+        "drawdown": 23.06
       },
       "points": [
         {
@@ -105107,12 +105299,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 23.02
+          "drawdown": 23.06
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 23.06
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -10.52
+        "date": "2026-12-16",
+        "value": -10.54
       },
       "relativeStrengthPoints": [
         {
@@ -107249,7 +107445,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -10.52
+          "value": -10.54
+        },
+        {
+          "date": "2026-12-16",
+          "value": -10.54
         }
       ]
     },
@@ -107259,8 +107459,8 @@
       "group": "country",
       "high": 99.32,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 14.38
+        "date": "2026-12-16",
+        "drawdown": 14.42
       },
       "points": [
         {
@@ -109397,12 +109597,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 14.38
+          "drawdown": 14.42
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 14.42
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -0.74
+        "date": "2026-12-16",
+        "value": -0.76
       },
       "relativeStrengthPoints": [
         {
@@ -111539,7 +111743,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -0.74
+          "value": -0.76
+        },
+        {
+          "date": "2026-12-16",
+          "value": -0.76
         }
       ]
     },
@@ -111549,8 +111757,8 @@
       "group": "country",
       "high": 50.99,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 13.06
+        "date": "2026-12-16",
+        "drawdown": 13.1
       },
       "points": [
         {
@@ -113687,12 +113895,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 13.06
+          "drawdown": 13.1
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 13.1
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 14.78
+        "date": "2026-12-16",
+        "value": 14.76
       },
       "relativeStrengthPoints": [
         {
@@ -115829,7 +116041,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 14.78
+          "value": 14.76
+        },
+        {
+          "date": "2026-12-16",
+          "value": 14.76
         }
       ]
     },
@@ -115839,8 +116055,8 @@
       "group": "country",
       "high": 49.39,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 9.41
+        "date": "2026-12-16",
+        "drawdown": 9.46
       },
       "points": [
         {
@@ -117977,12 +118193,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 9.41
+          "drawdown": 9.46
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 9.46
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 3.42
+        "date": "2026-12-16",
+        "value": 3.4
       },
       "relativeStrengthPoints": [
         {
@@ -120119,7 +120339,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 3.42
+          "value": 3.4
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3.4
         }
       ]
     },
@@ -120129,8 +120353,8 @@
       "group": "country",
       "high": 44.8,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 13.24
+        "date": "2026-12-16",
+        "drawdown": 13.3
       },
       "points": [
         {
@@ -122267,12 +122491,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 13.24
+          "drawdown": 13.3
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 13.3
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -1
+        "date": "2026-12-16",
+        "value": -1.05
       },
       "relativeStrengthPoints": [
         {
@@ -124409,7 +124637,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -1
+          "value": -1.05
+        },
+        {
+          "date": "2026-12-16",
+          "value": -1.05
         }
       ]
     },
@@ -124419,8 +124651,8 @@
       "group": "country",
       "high": 43.54,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 34.04
+        "date": "2026-12-16",
+        "drawdown": 34.06
       },
       "points": [
         {
@@ -126557,11 +126789,15 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 34.04
+          "drawdown": 34.06
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 34.06
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "value": -8.51
       },
       "relativeStrengthPoints": [
@@ -128700,6 +128936,10 @@
         {
           "date": "2026-12-15",
           "value": -8.51
+        },
+        {
+          "date": "2026-12-16",
+          "value": -8.51
         }
       ]
     },
@@ -128709,8 +128949,8 @@
       "group": "country",
       "high": 19.8,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 19.49
+        "date": "2026-12-16",
+        "drawdown": 19.55
       },
       "points": [
         {
@@ -130847,12 +131087,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 19.49
+          "drawdown": 19.55
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 19.55
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -3.67
+        "date": "2026-12-16",
+        "value": -3.71
       },
       "relativeStrengthPoints": [
         {
@@ -132989,7 +133233,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -3.67
+          "value": -3.71
+        },
+        {
+          "date": "2026-12-16",
+          "value": -3.71
         }
       ]
     },
@@ -132999,8 +133247,8 @@
       "group": "country",
       "high": 81.23,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 16.36
+        "date": "2026-12-16",
+        "drawdown": 16.4
       },
       "points": [
         {
@@ -135137,12 +135385,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 16.36
+          "drawdown": 16.4
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 16.4
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -2.65
+        "date": "2026-12-16",
+        "value": -2.66
       },
       "relativeStrengthPoints": [
         {
@@ -137279,7 +137531,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -2.65
+          "value": -2.66
+        },
+        {
+          "date": "2026-12-16",
+          "value": -2.66
         }
       ]
     },
@@ -137289,8 +137545,8 @@
       "group": "country",
       "high": 67.14,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 31.6
+        "date": "2026-12-16",
+        "drawdown": 31.63
       },
       "points": [
         {
@@ -139427,12 +139683,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 31.6
+          "drawdown": 31.63
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 31.63
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -8.62
+        "date": "2026-12-16",
+        "value": -8.63
       },
       "relativeStrengthPoints": [
         {
@@ -141569,7 +141829,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -8.62
+          "value": -8.63
+        },
+        {
+          "date": "2026-12-16",
+          "value": -8.63
         }
       ]
     },
@@ -141579,8 +141843,8 @@
       "group": "country",
       "high": 23.61,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 58.41
+        "date": "2026-12-16",
+        "drawdown": 58.37
       },
       "points": [
         {
@@ -143717,12 +143981,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 58.41
+          "drawdown": 58.37
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 58.37
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": -2.41
+        "date": "2026-12-16",
+        "value": -2.29
       },
       "relativeStrengthPoints": [
         {
@@ -145859,7 +146127,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": -2.41
+          "value": -2.29
+        },
+        {
+          "date": "2026-12-16",
+          "value": -2.29
         }
       ]
     },
@@ -145869,8 +146141,8 @@
       "group": "country",
       "high": 75.06,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 15.31
+        "date": "2026-12-16",
+        "drawdown": 15.33
       },
       "points": [
         {
@@ -148007,11 +148279,15 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 15.31
+          "drawdown": 15.33
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 15.33
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "value": -6.32
       },
       "relativeStrengthPoints": [
@@ -150150,6 +150426,10 @@
         {
           "date": "2026-12-15",
           "value": -6.32
+        },
+        {
+          "date": "2026-12-16",
+          "value": -6.32
         }
       ]
     },
@@ -150159,8 +150439,8 @@
       "group": "country",
       "high": 87,
       "latest": {
-        "date": "2026-12-15",
-        "drawdown": 16.91
+        "date": "2026-12-16",
+        "drawdown": 17.08
       },
       "points": [
         {
@@ -152297,12 +152577,16 @@
         },
         {
           "date": "2026-12-15",
-          "drawdown": 16.91
+          "drawdown": 17.08
+        },
+        {
+          "date": "2026-12-16",
+          "drawdown": 17.08
         }
       ],
       "latestRelativeStrength": {
-        "date": "2026-12-15",
-        "value": 18.11
+        "date": "2026-12-16",
+        "value": 17.9
       },
       "relativeStrengthPoints": [
         {
@@ -154439,7 +154723,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 18.11
+          "value": 17.9
+        },
+        {
+          "date": "2026-12-16",
+          "value": 17.9
         }
       ]
     }

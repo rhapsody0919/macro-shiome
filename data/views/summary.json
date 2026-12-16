@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-15T20:58:07.117Z",
-  "economyState": "経済は不安定な状況にあることが示唆されます。金利の差や不安定性の指標が高値を示しており、金融環境も悪化しているようです。また、失業保険の申請件数も増加しているようです。",
+  "generatedAt": "2026-12-16T12:58:07.289Z",
+  "economyState": "経済の状況は、金利の差や株価の不安定さなど、さまざまな要因が混在しています。経済の安定と不安定さの両方の兆候が見られます。経済の成長ペースは比較的低いですが、金融環境の不安定さが生じています。",
   "economyStateFactCount": 5,
   "warnings": [],
   "highlights": [
     {
       "id": "etf-gdx",
       "name": "金鉱株 (GDX)",
-      "drawdown": 33.97,
+      "drawdown": 33.99,
       "relativeStrength": 4.35,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "金鉱株がSPYに対して相対的に強い"
+      "note": null
     },
     {
       "id": "etf-uso",
       "name": "原油 (USO)",
-      "drawdown": 24.84,
+      "drawdown": 24.86,
       "relativeStrength": 1.19,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "原油がSPYに対して相対的に強い"
+      "note": null
     },
     {
       "id": "etf-ung",
       "name": "天然ガス (UNG)",
-      "drawdown": 60.39,
-      "relativeStrength": 2.61,
+      "drawdown": 60.46,
+      "relativeStrength": 2.45,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "天然ガスがSPYに対して相対的に強い"
+      "note": null
     },
     {
       "id": "etf-corn",
       "name": "コーン (CORN)",
-      "drawdown": 23.43,
-      "relativeStrength": 5.94,
+      "drawdown": 23.47,
+      "relativeStrength": 5.91,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "コーンがSPYに対して相対的に強い"
+      "note": null
     }
   ]
 }
