@@ -13062,41 +13062,46 @@
   {
     "date": "2026-12-07",
     "wti": 83.58,
-    "newJobPostings": 81.14
+    "newJobPostings": 84.03
   },
   {
     "date": "2026-12-08",
     "wti": 84.21,
-    "newJobPostings": 81.14
+    "newJobPostings": 86.15
   },
   {
     "date": "2026-12-09",
-    "wti": 84.21,
-    "newJobPostings": 81.14
+    "wti": 83.93,
+    "newJobPostings": 88.64
   },
   {
     "date": "2026-12-10",
-    "wti": 84.21,
-    "newJobPostings": 81.14
+    "wti": 83.75,
+    "newJobPostings": 91.94
   },
   {
     "date": "2026-12-11",
-    "wti": 84.21,
-    "newJobPostings": 81.14
+    "wti": 79,
+    "newJobPostings": 93.96
   },
   {
     "date": "2026-12-14",
-    "wti": 84.21,
-    "newJobPostings": null
+    "wti": 79.19,
+    "newJobPostings": 93.96
   },
   {
     "date": "2026-12-15",
-    "wti": 84.21,
-    "newJobPostings": null
+    "wti": 77.73,
+    "newJobPostings": 93.96
   },
   {
     "date": "2026-12-16",
-    "wti": null,
-    "newJobPostings": null
+    "wti": 77.73,
+    "newJobPostings": 93.96
+  },
+  {
+    "date": "2026-12-17",
+    "wti": 77.73,
+    "newJobPostings": 93.96
   }
 ]

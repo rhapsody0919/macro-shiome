@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-16T12:58:07.289Z",
-  "economyState": "経済の状況は、金利の差や株価の不安定さなど、さまざまな要因が混在しています。経済の安定と不安定さの両方の兆候が見られます。経済の成長ペースは比較的低いですが、金融環境の不安定さが生じています。",
+  "generatedAt": "2026-12-17T07:54:24.689Z",
+  "economyState": "経済は不安定な状況にあり、金融市場ではリスクの増加が感じられます。金融環境が厳しくなり、企業や個人が新規の融資を得ることが困難になっています。経済活動の安定性が低下している傾向があります。",
   "economyStateFactCount": 5,
   "warnings": [],
   "highlights": [
     {
       "id": "etf-gdx",
       "name": "金鉱株 (GDX)",
-      "drawdown": 33.99,
-      "relativeStrength": 4.35,
+      "drawdown": 34.58,
+      "relativeStrength": 2.29,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "金鉱株は、他の銘柄と比較して現在安値にあり、注目に値する。"
     },
     {
       "id": "etf-uso",
       "name": "原油 (USO)",
-      "drawdown": 24.86,
-      "relativeStrength": 1.19,
+      "drawdown": 21.94,
+      "relativeStrength": 3.98,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "原油の価格は低下しており、その銘柄は他の市場と比較して安値にあり、注目に値する。"
     },
     {
       "id": "etf-ung",
       "name": "天然ガス (UNG)",
-      "drawdown": 60.46,
-      "relativeStrength": 2.45,
+      "drawdown": 60.13,
+      "relativeStrength": 2.17,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "天然ガスの価格は低下しており、その銘柄は他の市場と比較して安値にあり、注目に値する。"
     },
     {
       "id": "etf-corn",
       "name": "コーン (CORN)",
-      "drawdown": 23.47,
-      "relativeStrength": 5.91,
+      "drawdown": 24.38,
+      "relativeStrength": 3.5,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": null
+      "note": "コーンの価格は低下しており、その銘柄は他の市場と比較して安値にあり、注目に値する。"
     }
   ]
 }
