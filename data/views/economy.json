@@ -12638,8 +12638,8 @@
     },
     {
       "month": "2026-09-01",
-      "importPrice": 8.1,
-      "exportPrice": 11.76,
+      "importPrice": 8.03,
+      "exportPrice": 11.7,
       "producerPrice": 6.35,
       "cpi": 3.72,
       "pce": 3.67,
@@ -12655,7 +12655,7 @@
       "vehicleSales": 16.44,
       "truckTonnage": 0,
       "newHomeSupply": 9.3,
-      "housingStartsSingle": 831,
+      "housingStartsSingle": 833,
       "commercialLoans": 10.28,
       "u6Rate": 7.6,
       "participationRate": 61.8,
@@ -12678,7 +12678,7 @@
       "newOrdersConsumerGoods": 12.14,
       "newOrdersCapitalGoods": 13.93,
       "buildingPermits": 1398,
-      "housingStarts": 1191,
+      "housingStarts": 1197,
       "newHomeSales": 614,
       "existingHomeSales": 3970000,
       "jpUnemploymentRate": 2.4,
@@ -12763,7 +12763,7 @@
       "vehicleSales": 16.14,
       "truckTonnage": null,
       "newHomeSupply": 8,
-      "housingStartsSingle": 864,
+      "housingStartsSingle": 841,
       "commercialLoans": 11.27,
       "u6Rate": 7.9,
       "participationRate": 61.9,
@@ -12786,7 +12786,7 @@
       "newOrdersConsumerGoods": 14.8,
       "newOrdersCapitalGoods": 14.79,
       "buildingPermits": 1297,
-      "housingStarts": 1309,
+      "housingStarts": 1282,
       "newHomeSales": 701,
       "existingHomeSales": 3720000,
       "jpUnemploymentRate": 2.4,
@@ -12854,12 +12854,12 @@
     },
     {
       "month": "2026-11-01",
-      "importPrice": null,
-      "exportPrice": null,
+      "importPrice": 9.7,
+      "exportPrice": 11.91,
       "producerPrice": 5.74,
       "cpi": 3.73,
       "pce": null,
-      "copperPrice": null,
+      "copperPrice": 13108.56,
       "payrolls": 0.48,
       "employmentLevel": -0.08,
       "fullTimeEmployment": 1.26,
@@ -12871,7 +12871,7 @@
       "vehicleSales": 16.21,
       "truckTonnage": null,
       "newHomeSupply": null,
-      "housingStartsSingle": null,
+      "housingStartsSingle": 786,
       "commercialLoans": 11.6,
       "u6Rate": 7.5,
       "participationRate": 61.8,
@@ -12893,8 +12893,8 @@
       "industrialProduction": 1.84,
       "newOrdersConsumerGoods": null,
       "newOrdersCapitalGoods": null,
-      "buildingPermits": null,
-      "housingStarts": null,
+      "buildingPermits": 1191,
+      "housingStarts": 1191,
       "newHomeSales": null,
       "existingHomeSales": 3490000,
       "jpUnemploymentRate": null,
@@ -12913,12 +12913,12 @@
       "jpMonetaryBase": 5308554,
       "jpWorkingHours": null,
       "jpPublicWorks": null,
-      "jpCpiCoreCore": null,
+      "jpCpiCoreCore": 2.2,
       "jpInventoryRatio": null,
       "jpTopix": null,
       "jpConsumptionIndex": null,
-      "jpCpiCore": null,
-      "jpCpi": null,
+      "jpCpiCore": 2.6,
+      "jpCpi": 2.5,
       "jpSppi": null,
       "jpWatcherCurrent": null,
       "jpBsiLarge": null,
@@ -13050,7 +13050,7 @@
       "jobOpenings": null,
       "bidToCover": null,
       "nyFedSurvey": 15.9,
-      "phillyFedSurvey": null,
+      "phillyFedSurvey": 2.3,
       "sp500Yoy": 8.68,
       "usTenYearMonthly": null,
       "jpTenYear": null,
@@ -13072,11 +13072,11 @@
   "coverage": [
     {
       "indicatorId": "import-price",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "export-price",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "producer-price",
@@ -13092,7 +13092,7 @@
     },
     {
       "indicatorId": "copper-price",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "payrolls",
@@ -13144,7 +13144,7 @@
     },
     {
       "indicatorId": "housing-starts-single",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "commercial-loans",
@@ -13228,11 +13228,11 @@
     },
     {
       "indicatorId": "building-permits",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "housing-starts",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "new-home-sales",
@@ -13308,7 +13308,7 @@
     },
     {
       "indicatorId": "jp-cpi-core-core",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-inventory-ratio",
@@ -13324,11 +13324,11 @@
     },
     {
       "indicatorId": "jp-cpi-core",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-cpi",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-sppi",
@@ -13412,7 +13412,7 @@
     },
     {
       "indicatorId": "philly-fed-survey",
-      "latestMonth": "2026-11-01"
+      "latestMonth": "2026-12-01"
     },
     {
       "indicatorId": "us-10y-monthly",

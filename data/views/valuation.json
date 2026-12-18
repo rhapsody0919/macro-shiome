@@ -8384,6 +8384,22 @@
         "overvaluation": null,
         "isForwardEpsHigh": false,
         "isTrailingEpsHigh": false
+      },
+      {
+        "date": "2026-12-18",
+        "index": 6974.08,
+        "forwardPe": null,
+        "trailingPe": null,
+        "forwardEps": null,
+        "trailingEps": null,
+        "earningsYield": null,
+        "realRate": 2.7700000000000005,
+        "yieldSpread": null,
+        "fairValue": null,
+        "fairValueBasis": null,
+        "overvaluation": null,
+        "isForwardEpsHigh": false,
+        "isTrailingEpsHigh": false
       }
     ],
     "baselines": {
@@ -8396,8 +8412,8 @@
     "targetYield": 3.67,
     "targetYieldContext": {
       "realRateAtSetting": 2.4,
-      "currentRealRate": 2.79,
-      "drift": 0.3900000000000001,
+      "currentRealRate": 2.7700000000000005,
+      "drift": 0.37000000000000055,
       "riskPremium": 1.27
     },
     "correlation": {
@@ -8419,29 +8435,29 @@
     },
     "spreadDistribution": {
       "years": 5,
-      "mean": 3.4705551558653216,
-      "sd": 1.1144407281520072,
-      "n": 169,
+      "mean": 3.4573621441021656,
+      "sd": 1.1044562471193298,
+      "n": 168,
       "latest": 2.8142857142857145,
-      "latestPercentile": 40.532544378698226,
+      "latestPercentile": 40.773809523809526,
       "latestDate": "2026-12-04"
     },
     "forwardPeDistribution": {
       "years": 5,
-      "mean": 19.747928994082834,
-      "sd": 1.8895416664402678,
-      "n": 169,
+      "mean": 19.73928571428571,
+      "sd": 1.8918367248067751,
+      "n": 168,
       "latest": 17.5,
-      "latestPercentile": 12.42603550295858,
+      "latestPercentile": 12.5,
       "latestDate": "2026-12-04"
     },
     "trailingPeDistribution": {
       "years": 5,
-      "mean": 24.353892215568866,
-      "sd": 3.385791511151748,
-      "n": 167,
+      "mean": 24.351204819277115,
+      "sd": 3.395857332760239,
+      "n": 166,
       "latest": 23.7,
-      "latestPercentile": 40.7185628742515,
+      "latestPercentile": 40.963855421686745,
       "latestDate": "2026-12-04"
     },
     "hasForwardEps": true,
@@ -16832,6 +16848,22 @@
         "overvaluation": -24.515634183028023,
         "isForwardEpsHigh": false,
         "isTrailingEpsHigh": true
+      },
+      {
+        "date": "2026-12-18",
+        "index": 27406.29,
+        "forwardPe": null,
+        "trailingPe": 25.66,
+        "forwardEps": null,
+        "trailingEps": 1068.0549493374904,
+        "earningsYield": 3.897116134060795,
+        "realRate": 2.7700000000000005,
+        "yieldSpread": 1.1271161340607945,
+        "fairValue": 32662.230866589918,
+        "fairValueBasis": 27406.29,
+        "overvaluation": -19.177863426935637,
+        "isForwardEpsHigh": false,
+        "isTrailingEpsHigh": false
       }
     ],
     "baselines": {
@@ -16844,45 +16876,45 @@
     "targetYield": 3.27,
     "targetYieldContext": {
       "realRateAtSetting": 2.4,
-      "currentRealRate": 2.79,
-      "drift": 0.3900000000000001,
+      "currentRealRate": 2.7700000000000005,
+      "drift": 0.37000000000000055,
       "riskPremium": 0.8700000000000001
     },
     "correlation": {
       "halfYear": {
         "kind": "ok",
-        "r": -0.5999495697244043,
-        "n": 17
+        "r": -0.6145011405083625,
+        "n": 18
       },
       "oneYear": {
         "kind": "ok",
-        "r": -0.5999495697244043,
-        "n": 17
+        "r": -0.6145011405083625,
+        "n": 18
       },
       "all": {
         "kind": "ok",
-        "r": -0.5999495697244043,
-        "n": 17
+        "r": -0.6145011405083625,
+        "n": 18
       }
     },
     "spreadDistribution": {
       "years": 5,
-      "mean": 0.8272000856188504,
-      "sd": 0.3412904322945923,
-      "n": 17,
-      "latest": 1.2816612377850163,
-      "latestPercentile": 91.17647058823529,
-      "latestDate": "2026-12-11"
+      "mean": 0.8438620883100695,
+      "sd": 0.33856261745277216,
+      "n": 18,
+      "latest": 1.1271161340607945,
+      "latestPercentile": 75,
+      "latestDate": "2026-12-18"
     },
     "forwardPeDistribution": null,
     "trailingPeDistribution": {
       "years": 5,
-      "mean": 28.634117647058826,
-      "sd": 3.098177001930993,
-      "n": 17,
-      "latest": 24.56,
-      "latestPercentile": 8.823529411764707,
-      "latestDate": "2026-12-11"
+      "mean": 28.46888888888889,
+      "sd": 3.086337804867062,
+      "n": 18,
+      "latest": 25.66,
+      "latestPercentile": 25,
+      "latestDate": "2026-12-18"
     },
     "hasForwardEps": false,
     "accumulationNote": "実績 PER は連動 ETF (QQQ) 経由でしか取れず、提供元が現在値しか出さないため過去に遡れない。"
