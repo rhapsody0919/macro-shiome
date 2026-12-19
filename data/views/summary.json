@@ -1,45 +1,17 @@
 {
-  "generatedAt": "2026-12-18T07:29:14.185Z",
-  "economyState": "経済状況は、比較的安定しているように見えます。金利の差や不安定性の指標は安定しており、金融環境も比較的穏健な状況です。ただし、失業保険申請の件数は高いことが示唆されており、雇用の状況は少し不安定な印象を受けます。",
+  "generatedAt": "2026-12-19T07:11:18.777Z",
+  "economyState": "経済は不安定な状態にあり、リスクの高まりが指摘されている。金利の差や株価の不安定性が示すように、市場の動きは不安定である。同時に、失業保険の申請件数の増加は、雇用市場の状況が悪化していることを示している。",
   "economyStateFactCount": 5,
-  "warnings": [
-    {
-      "id": "wide-credit-spread",
-      "label": "ハイイールド債スプレッド",
-      "value": 3.89,
-      "basis": "percentile",
-      "percentile": 91.71428571428571,
-      "date": "2026-12-18",
-      "note": "ハイイールド債の価値が低くなるため、投資家はより高い利息を要求する傾向がある。"
-    }
-  ],
+  "warnings": [],
   "highlights": [
-    {
-      "id": "etf-gdx",
-      "name": "金鉱株 (GDX)",
-      "drawdown": 33.3,
-      "relativeStrength": 0.95,
-      "hasBreakout": false,
-      "signalCount": 2,
-      "note": "金鉱株の業績がSPYとの相対的な強さを示している。"
-    },
-    {
-      "id": "etf-uso",
-      "name": "原油 (USO)",
-      "drawdown": 19.77,
-      "relativeStrength": 3.45,
-      "hasBreakout": false,
-      "signalCount": 2,
-      "note": "原油の価格変動がSPYとの相対的な強さを示している。"
-    },
     {
       "id": "etf-corn",
       "name": "コーン (CORN)",
-      "drawdown": 23.79,
-      "relativeStrength": 0.98,
+      "drawdown": 23.29,
+      "relativeStrength": 0.49,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "コーンの価格変動がSPYとの相対的な強さを示している。"
+      "note": "コーンが下落率が深い銘柄の一角であり、SPYに対して相対的に強いため注目に値する。"
     }
   ]
 }

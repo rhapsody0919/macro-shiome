@@ -8387,17 +8387,17 @@
       },
       {
         "date": "2026-12-18",
-        "index": 6974.08,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 2.7700000000000005,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": null,
-        "overvaluation": null,
+        "index": 7196.6,
+        "forwardPe": 16.9,
+        "trailingPe": 22.6,
+        "forwardEps": 0.4142011834319527,
+        "trailingEps": 0.30973451327433627,
+        "earningsYield": 5.9171597633136095,
+        "realRate": 2.85,
+        "yieldSpread": 3.0671597633136094,
+        "fairValue": 8.439632514287092,
+        "fairValueBasis": 7,
+        "overvaluation": -20.566178775529885,
         "isForwardEpsHigh": false,
         "isTrailingEpsHigh": false
       }
@@ -8407,58 +8407,58 @@
       "pe10y": 19.1,
       "trailingPe5y": 24.4,
       "trailingPe10y": 23.7,
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-18"
     },
     "targetYield": 3.67,
     "targetYieldContext": {
       "realRateAtSetting": 2.4,
-      "currentRealRate": 2.7700000000000005,
-      "drift": 0.37000000000000055,
+      "currentRealRate": 2.85,
+      "drift": 0.4500000000000002,
       "riskPremium": 1.27
     },
     "correlation": {
       "halfYear": {
         "kind": "ok",
-        "r": 0.13089611184479022,
-        "n": 17
+        "r": 0.18685399584764517,
+        "n": 18
       },
       "oneYear": {
         "kind": "ok",
-        "r": -0.36404936220357115,
-        "n": 32
+        "r": -0.3342229230125044,
+        "n": 33
       },
       "all": {
         "kind": "ok",
-        "r": 0.04756180482251589,
-        "n": 180
+        "r": 0.019672358369147224,
+        "n": 181
       }
     },
     "spreadDistribution": {
       "years": 5,
-      "mean": 3.4573621441021656,
-      "sd": 1.1044562471193298,
-      "n": 168,
-      "latest": 2.8142857142857145,
-      "latestPercentile": 40.773809523809526,
-      "latestDate": "2026-12-04"
+      "mean": 3.4550532542750143,
+      "sd": 1.1015732755181662,
+      "n": 169,
+      "latest": 3.0671597633136094,
+      "latestPercentile": 55.325443786982255,
+      "latestDate": "2026-12-18"
     },
     "forwardPeDistribution": {
       "years": 5,
-      "mean": 19.73928571428571,
-      "sd": 1.8918367248067751,
-      "n": 168,
-      "latest": 17.5,
-      "latestPercentile": 12.5,
-      "latestDate": "2026-12-04"
+      "mean": 19.72248520710059,
+      "sd": 1.898800618017133,
+      "n": 169,
+      "latest": 16.9,
+      "latestPercentile": 8.579881656804734,
+      "latestDate": "2026-12-18"
     },
     "trailingPeDistribution": {
       "years": 5,
-      "mean": 24.351204819277115,
-      "sd": 3.395857332760239,
-      "n": 166,
-      "latest": 23.7,
-      "latestPercentile": 40.963855421686745,
-      "latestDate": "2026-12-04"
+      "mean": 24.340718562874258,
+      "sd": 3.3883243128767444,
+      "n": 167,
+      "latest": 22.6,
+      "latestPercentile": 34.73053892215569,
+      "latestDate": "2026-12-18"
     },
     "hasForwardEps": true,
     "accumulationNote": null
@@ -16851,19 +16851,19 @@
       },
       {
         "date": "2026-12-18",
-        "index": 27406.29,
+        "index": 27826.76,
         "forwardPe": null,
-        "trailingPe": 25.66,
+        "trailingPe": 24.38,
         "forwardEps": null,
-        "trailingEps": 1068.0549493374904,
-        "earningsYield": 3.897116134060795,
-        "realRate": 2.7700000000000005,
-        "yieldSpread": 1.1271161340607945,
-        "fairValue": 32662.230866589918,
-        "fairValueBasis": 27406.29,
-        "overvaluation": -19.177863426935637,
+        "trailingEps": 1141.3765381460214,
+        "earningsYield": 4.1017227235438884,
+        "realRate": 2.85,
+        "yieldSpread": 1.2517227235438884,
+        "fairValue": 34904.48128886916,
+        "fairValueBasis": 27826.76,
+        "overvaluation": -25.434945674125053,
         "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
+        "isTrailingEpsHigh": true
       }
     ],
     "baselines": {
@@ -16876,44 +16876,44 @@
     "targetYield": 3.27,
     "targetYieldContext": {
       "realRateAtSetting": 2.4,
-      "currentRealRate": 2.7700000000000005,
-      "drift": 0.37000000000000055,
+      "currentRealRate": 2.85,
+      "drift": 0.4500000000000002,
       "riskPremium": 0.8700000000000001
     },
     "correlation": {
       "halfYear": {
         "kind": "ok",
-        "r": -0.6145011405083625,
+        "r": -0.5757441878658985,
         "n": 18
       },
       "oneYear": {
         "kind": "ok",
-        "r": -0.6145011405083625,
+        "r": -0.5757441878658985,
         "n": 18
       },
       "all": {
         "kind": "ok",
-        "r": -0.6145011405083625,
+        "r": -0.5757441878658985,
         "n": 18
       }
     },
     "spreadDistribution": {
       "years": 5,
-      "mean": 0.8438620883100695,
-      "sd": 0.33856261745277216,
+      "mean": 0.8507846766146858,
+      "sd": 0.34588963082770763,
       "n": 18,
-      "latest": 1.1271161340607945,
-      "latestPercentile": 75,
+      "latest": 1.2517227235438884,
+      "latestPercentile": 86.11111111111111,
       "latestDate": "2026-12-18"
     },
     "forwardPeDistribution": null,
     "trailingPeDistribution": {
       "years": 5,
-      "mean": 28.46888888888889,
-      "sd": 3.086337804867062,
+      "mean": 28.39777777777778,
+      "sd": 3.1685152499063167,
       "n": 18,
-      "latest": 25.66,
-      "latestPercentile": 25,
+      "latest": 24.38,
+      "latestPercentile": 8.333333333333332,
       "latestDate": "2026-12-18"
     },
     "hasForwardEps": false,
