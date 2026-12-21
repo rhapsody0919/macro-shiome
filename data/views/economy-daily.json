@@ -13108,5 +13108,10 @@
     "date": "2026-12-18",
     "wti": 77.73,
     "newJobPostings": 93.96
+  },
+  {
+    "date": "2026-12-21",
+    "wti": 77.73,
+    "newJobPostings": null
   }
 ]

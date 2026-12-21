@@ -16853,15 +16853,15 @@
         "date": "2026-12-18",
         "index": 27826.76,
         "forwardPe": null,
-        "trailingPe": 24.38,
+        "trailingPe": 24.7,
         "forwardEps": null,
-        "trailingEps": 1141.3765381460214,
-        "earningsYield": 4.1017227235438884,
+        "trailingEps": 1126.5894736842106,
+        "earningsYield": 4.048582995951417,
         "realRate": 2.85,
-        "yieldSpread": 1.2517227235438884,
-        "fairValue": 34904.48128886916,
+        "yieldSpread": 1.198582995951417,
+        "fairValue": 34452.27748269757,
         "fairValueBasis": 27826.76,
-        "overvaluation": -25.434945674125053,
+        "overvaluation": -23.80987755203112,
         "isForwardEpsHigh": false,
         "isTrailingEpsHigh": true
       }
@@ -16883,37 +16883,37 @@
     "correlation": {
       "halfYear": {
         "kind": "ok",
-        "r": -0.5757441878658985,
+        "r": -0.5839316564346669,
         "n": 18
       },
       "oneYear": {
         "kind": "ok",
-        "r": -0.5757441878658985,
+        "r": -0.5839316564346669,
         "n": 18
       },
       "all": {
         "kind": "ok",
-        "r": -0.5757441878658985,
+        "r": -0.5839316564346669,
         "n": 18
       }
     },
     "spreadDistribution": {
       "years": 5,
-      "mean": 0.8507846766146858,
-      "sd": 0.34588963082770763,
+      "mean": 0.8478324695262152,
+      "sd": 0.34247621627320146,
       "n": 18,
-      "latest": 1.2517227235438884,
-      "latestPercentile": 86.11111111111111,
+      "latest": 1.198582995951417,
+      "latestPercentile": 75,
       "latestDate": "2026-12-18"
     },
     "forwardPeDistribution": null,
     "trailingPeDistribution": {
       "years": 5,
-      "mean": 28.39777777777778,
-      "sd": 3.1685152499063167,
+      "mean": 28.415555555555557,
+      "sd": 3.145460262257005,
       "n": 18,
-      "latest": 24.38,
-      "latestPercentile": 8.333333333333332,
+      "latest": 24.7,
+      "latestPercentile": 13.88888888888889,
       "latestDate": "2026-12-18"
     },
     "hasForwardEps": false,
