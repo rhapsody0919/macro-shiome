@@ -12920,13 +12920,13 @@
       "jpCpiCore": 2.6,
       "jpCpi": 2.5,
       "jpSppi": null,
-      "jpWatcherCurrent": null,
+      "jpWatcherCurrent": 45.7,
       "jpBsiLarge": null,
       "jpBsiMid": null,
       "jpBsiSmall": null,
       "jpTankanLargeMfg": null,
       "jpTankanLargeNonmfg": null,
-      "jpWatcherOutlook": null,
+      "jpWatcherOutlook": 46.7,
       "jpRealWage": null,
       "jpNewJobRatio": null,
       "jpJobRatio": null,
@@ -13336,11 +13336,11 @@
     },
     {
       "indicatorId": "jp-watcher-current",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-watcher-outlook",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-real-wage",
