@@ -12300,7 +12300,7 @@
       "jpTenYear": 2.65,
       "deTenYear": 3.05,
       "federalDeficit": -292648.46,
-      "moneyStock": 22980.8,
+      "moneyStock": 22980.7,
       "treasuryAvgRate": 3.35,
       "treasuryAvgRateBills": 3.69,
       "treasuryAvgRateNotes": 3.25,
@@ -12819,7 +12819,7 @@
       "jpTankanLargeMfg": null,
       "jpTankanLargeNonmfg": null,
       "jpWatcherOutlook": 46.5,
-      "jpRealWage": 95.7,
+      "jpRealWage": 95.6,
       "jpNewJobRatio": 2.09,
       "jpJobRatio": 1.19,
       "jpExportPrice": 165.5,
@@ -12840,7 +12840,7 @@
       "jpTenYear": 2.75,
       "deTenYear": 3.42,
       "federalDeficit": -404063.55,
-      "moneyStock": 23532.8,
+      "moneyStock": 23532.1,
       "treasuryAvgRate": 3.58,
       "treasuryAvgRateBills": 4.01,
       "treasuryAvgRateNotes": 3.4,
@@ -12948,7 +12948,7 @@
       "jpTenYear": 2.64,
       "deTenYear": 3.3,
       "federalDeficit": -182577.7,
-      "moneyStock": null,
+      "moneyStock": 23623.4,
       "treasuryAvgRate": 3.63,
       "treasuryAvgRateBills": 4.1,
       "treasuryAvgRateNotes": 3.45,
@@ -13432,7 +13432,7 @@
     },
     {
       "indicatorId": "money-stock",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "unemployment-rate",
