@@ -13096,32 +13096,37 @@
   },
   {
     "date": "2026-12-16",
-    "wti": 77.73,
+    "wti": 80.1,
     "newJobPostings": 93.96
   },
   {
     "date": "2026-12-17",
-    "wti": 77.73,
+    "wti": 83.67,
     "newJobPostings": 93.96
   },
   {
     "date": "2026-12-18",
-    "wti": 77.73,
+    "wti": 83.67,
     "newJobPostings": 93.96
   },
   {
     "date": "2026-12-21",
-    "wti": 77.73,
+    "wti": 84.47,
     "newJobPostings": null
   },
   {
     "date": "2026-12-22",
-    "wti": 77.73,
+    "wti": 86.64,
     "newJobPostings": null
   },
   {
     "date": "2026-12-23",
-    "wti": null,
+    "wti": 86.64,
+    "newJobPostings": null
+  },
+  {
+    "date": "2026-12-24",
+    "wti": 86.64,
     "newJobPostings": null
   }
 ]
