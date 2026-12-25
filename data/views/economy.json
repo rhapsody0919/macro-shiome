@@ -12897,7 +12897,7 @@
       "housingStarts": 1191,
       "newHomeSales": 562,
       "existingHomeSales": 3490000,
-      "jpUnemploymentRate": null,
+      "jpUnemploymentRate": 2.5,
       "jpProducerPrice": 7.7,
       "jpCurrentAccount": null,
       "jpTradeBalance": null,
@@ -12928,17 +12928,17 @@
       "jpTankanLargeNonmfg": null,
       "jpWatcherOutlook": 46.7,
       "jpRealWage": null,
-      "jpNewJobRatio": null,
-      "jpJobRatio": null,
+      "jpNewJobRatio": 2.16,
+      "jpJobRatio": 1.2,
       "jpExportPrice": 166,
       "jpImportPrice": 207.2,
       "jpDiLeading": null,
       "jpDiCoincident": null,
       "jpDiLagging": null,
       "jpGdpGrowth": null,
-      "jpHousingStarts": null,
-      "jpHousingStartsOwned": null,
-      "jpHousingStartsRented": null,
+      "jpHousingStarts": 750624,
+      "jpHousingStartsOwned": 16988,
+      "jpHousingStartsRented": 25650,
       "jobOpenings": null,
       "bidToCover": null,
       "nyFedSurvey": 7.8,
@@ -13244,7 +13244,7 @@
     },
     {
       "indicatorId": "jp-unemployment-rate",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-producer-price",
@@ -13348,11 +13348,11 @@
     },
     {
       "indicatorId": "jp-new-job-ratio",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-job-ratio",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-export-price",
@@ -13388,15 +13388,15 @@
     },
     {
       "indicatorId": "jp-housing-starts",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-housing-starts-owned",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-housing-starts-rented",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "job-openings",
