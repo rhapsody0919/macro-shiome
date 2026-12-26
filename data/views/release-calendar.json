@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:18:54.127Z",
+  "generatedAt": "2026-12-26T07:56:46.616Z",
   "entries": [
     {
       "label": "Standard & Poors",
@@ -225,7 +225,7 @@
         "hy-spread",
         "ig-spread"
       ],
-      "nextReleaseDate": "2026-12-25",
+      "nextReleaseDate": "2026-12-28",
       "source": "fred"
     },
     {
@@ -318,7 +318,7 @@
       "indicatorIds": [
         "nikkei225"
       ],
-      "nextReleaseDate": "2026-12-25",
+      "nextReleaseDate": "2026-12-28",
       "source": "fred"
     },
     {
