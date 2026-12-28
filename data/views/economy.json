@@ -12905,16 +12905,16 @@
       "jpConsumption": null,
       "jpDisposableIncome": null,
       "jpPropensityToConsume": null,
-      "jpIndustrialProduction": null,
-      "jpShipments": null,
-      "jpInventory": null,
+      "jpIndustrialProduction": 102.6,
+      "jpShipments": 100.1,
+      "jpInventory": 101,
       "jpOperatingRate": null,
       "jpBankLending": 6051108,
       "jpMonetaryBase": 5308554,
       "jpWorkingHours": null,
       "jpPublicWorks": null,
       "jpCpiCoreCore": 2.2,
-      "jpInventoryRatio": null,
+      "jpInventoryRatio": 110.8,
       "jpTopix": 3878.66,
       "jpConsumptionIndex": null,
       "jpCpiCore": 2.6,
@@ -13276,15 +13276,15 @@
     },
     {
       "indicatorId": "jp-industrial-production",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-shipments",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-inventory",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-operating-rate",
@@ -13312,7 +13312,7 @@
     },
     {
       "indicatorId": "jp-inventory-ratio",
-      "latestMonth": "2026-10-01"
+      "latestMonth": "2026-11-01"
     },
     {
       "indicatorId": "jp-topix",
