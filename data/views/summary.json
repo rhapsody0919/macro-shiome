@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-30T08:47:56.932Z",
-  "economyState": "経済は、現在の状況から見て、比較的安定しているように見えます。金利の格差が広がっているため、債券の市場は不安定な気配があります。ただし、株式市場の不安定さは高くありません。失業保険申請の件数も、比較的安定している状況です。",
+  "generatedAt": "2026-12-31T08:51:29.853Z",
+  "economyState": "経済は安定した状態ですが、金融市場では不安定さが感じられます。金利の差や株価の不安定さが指摘されています。また、失業保険の申請件数も増加しています。",
   "economyStateFactCount": 5,
   "warnings": [],
   "highlights": [
     {
       "id": "etf-corn",
       "name": "コーン (CORN)",
-      "drawdown": 22.7,
-      "relativeStrength": 0.05,
+      "drawdown": 22.93,
+      "relativeStrength": 0.66,
       "hasBreakout": false,
       "signalCount": 2,
-      "note": "コーンが下落率が深い銘柄の一角でありながらSPYに対して相対的に強いため注目に値する。"
+      "note": "コーンがSPYに対して相対的に強いことから注目に値する。"
     }
   ]
 }
