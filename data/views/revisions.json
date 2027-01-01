@@ -1,55 +1,5 @@
 [
   {
-    "date": "2016-12-02",
-    "blendedToday": null,
-    "blendedLastWeek": null,
-    "blendedQuarterEnd": null,
-    "growthCurrentYear": null,
-    "growthNextYear": null,
-    "growthNextQuarter": null,
-    "growthQuarterAfterNext": null
-  },
-  {
-    "date": "2016-12-09",
-    "blendedToday": null,
-    "blendedLastWeek": null,
-    "blendedQuarterEnd": null,
-    "growthCurrentYear": null,
-    "growthNextYear": null,
-    "growthNextQuarter": null,
-    "growthQuarterAfterNext": null
-  },
-  {
-    "date": "2016-12-16",
-    "blendedToday": null,
-    "blendedLastWeek": null,
-    "blendedQuarterEnd": null,
-    "growthCurrentYear": null,
-    "growthNextYear": null,
-    "growthNextQuarter": null,
-    "growthQuarterAfterNext": null
-  },
-  {
-    "date": "2016-12-23",
-    "blendedToday": null,
-    "blendedLastWeek": null,
-    "blendedQuarterEnd": null,
-    "growthCurrentYear": null,
-    "growthNextYear": null,
-    "growthNextQuarter": null,
-    "growthQuarterAfterNext": null
-  },
-  {
-    "date": "2016-12-30",
-    "blendedToday": null,
-    "blendedLastWeek": null,
-    "blendedQuarterEnd": null,
-    "growthCurrentYear": null,
-    "growthNextYear": null,
-    "growthNextQuarter": null,
-    "growthQuarterAfterNext": null
-  },
-  {
     "date": "2017-01-06",
     "blendedToday": null,
     "blendedLastWeek": null,
@@ -5251,6 +5201,16 @@
   },
   {
     "date": "2026-12-25",
+    "blendedToday": null,
+    "blendedLastWeek": null,
+    "blendedQuarterEnd": null,
+    "growthCurrentYear": null,
+    "growthNextYear": null,
+    "growthNextQuarter": null,
+    "growthQuarterAfterNext": null
+  },
+  {
+    "date": "2027-01-01",
     "blendedToday": null,
     "blendedLastWeek": null,
     "blendedQuarterEnd": null,

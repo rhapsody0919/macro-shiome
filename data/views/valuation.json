@@ -2,86 +2,6 @@
   "sp500": {
     "points": [
       {
-        "date": "2016-12-02",
-        "index": 2191.95,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.49,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": null,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
-      {
-        "date": "2016-12-09",
-        "index": 2259.53,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.5100000000000002,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": null,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
-      {
-        "date": "2016-12-16",
-        "index": 2258.07,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.74,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": null,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
-      {
-        "date": "2016-12-23",
-        "index": 2263.79,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.5799999999999998,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": null,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
-      {
-        "date": "2016-12-30",
-        "index": 2238.83,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.5000000000000002,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": null,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
-      {
         "date": "2017-01-06",
         "index": 2276.98,
         "forwardPe": null,
@@ -8416,6 +8336,22 @@
         "overvaluation": null,
         "isForwardEpsHigh": false,
         "isTrailingEpsHigh": false
+      },
+      {
+        "date": "2027-01-01",
+        "index": 7331.44,
+        "forwardPe": null,
+        "trailingPe": null,
+        "forwardEps": null,
+        "trailingEps": null,
+        "earningsYield": null,
+        "realRate": 2.8599999999999994,
+        "yieldSpread": null,
+        "fairValue": null,
+        "fairValueBasis": null,
+        "overvaluation": null,
+        "isForwardEpsHigh": false,
+        "isTrailingEpsHigh": false
       }
     ],
     "baselines": {
@@ -8428,8 +8364,8 @@
     "targetYield": 3.67,
     "targetYieldContext": {
       "realRateAtSetting": 2.4,
-      "currentRealRate": 2.87,
-      "drift": 0.4700000000000002,
+      "currentRealRate": 2.8599999999999994,
+      "drift": 0.4599999999999995,
       "riskPremium": 1.27
     },
     "correlation": {
@@ -8481,86 +8417,6 @@
   },
   "nasdaq100": {
     "points": [
-      {
-        "date": "2016-12-02",
-        "index": 4739.37,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.49,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": 4739.37,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
-      {
-        "date": "2016-12-09",
-        "index": 4895.9,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.5100000000000002,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": 4895.9,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
-      {
-        "date": "2016-12-16",
-        "index": 4914.86,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.74,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": 4914.86,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
-      {
-        "date": "2016-12-23",
-        "index": 4940.02,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.5799999999999998,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": 4940.02,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
-      {
-        "date": "2016-12-30",
-        "index": 4863.62,
-        "forwardPe": null,
-        "trailingPe": null,
-        "forwardEps": null,
-        "trailingEps": null,
-        "earningsYield": null,
-        "realRate": 0.5000000000000002,
-        "yieldSpread": null,
-        "fairValue": null,
-        "fairValueBasis": 4863.62,
-        "overvaluation": null,
-        "isForwardEpsHigh": false,
-        "isTrailingEpsHigh": false
-      },
       {
         "date": "2017-01-06",
         "index": 5007.08,
@@ -16896,6 +16752,22 @@
         "overvaluation": -20.682871962713833,
         "isForwardEpsHigh": false,
         "isTrailingEpsHigh": false
+      },
+      {
+        "date": "2027-01-01",
+        "index": 27264.36,
+        "forwardPe": null,
+        "trailingPe": 24.52,
+        "forwardEps": null,
+        "trailingEps": 1111.9233278955955,
+        "earningsYield": 4.078303425774878,
+        "realRate": 2.8599999999999994,
+        "yieldSpread": 1.2183034257748782,
+        "fairValue": 34003.77149527815,
+        "fairValueBasis": 27264.36,
+        "overvaluation": -24.7187591980085,
+        "isForwardEpsHigh": false,
+        "isTrailingEpsHigh": false
       }
     ],
     "baselines": {
@@ -16908,45 +16780,45 @@
     "targetYield": 3.27,
     "targetYieldContext": {
       "realRateAtSetting": 2.4,
-      "currentRealRate": 2.87,
-      "drift": 0.4700000000000002,
+      "currentRealRate": 2.8599999999999994,
+      "drift": 0.4599999999999995,
       "riskPremium": 0.8700000000000001
     },
     "correlation": {
       "halfYear": {
         "kind": "ok",
-        "r": -0.5764510471092351,
-        "n": 19
+        "r": -0.5940978565670578,
+        "n": 20
       },
       "oneYear": {
         "kind": "ok",
-        "r": -0.5764510471092351,
-        "n": 19
+        "r": -0.5940978565670578,
+        "n": 20
       },
       "all": {
         "kind": "ok",
-        "r": -0.5764510471092351,
-        "n": 19
+        "r": -0.5940978565670578,
+        "n": 20
       }
     },
     "spreadDistribution": {
       "years": 5,
-      "mean": 0.8603849665606639,
-      "sd": 0.3374958149492546,
-      "n": 19,
-      "latest": 1.076329913180742,
-      "latestPercentile": 71.05263157894737,
-      "latestDate": "2026-12-25"
+      "mean": 0.8782808895213746,
+      "sd": 0.33810322265487835,
+      "n": 20,
+      "latest": 1.2183034257748782,
+      "latestPercentile": 82.5,
+      "latestDate": "2027-01-01"
     },
     "forwardPeDistribution": null,
     "trailingPeDistribution": {
       "years": 5,
-      "mean": 28.25368421052632,
-      "sd": 3.137212511001014,
-      "n": 19,
-      "latest": 25.34,
-      "latestPercentile": 28.947368421052634,
-      "latestDate": "2026-12-25"
+      "mean": 28.067,
+      "sd": 3.165614765271552,
+      "n": 20,
+      "latest": 24.52,
+      "latestPercentile": 7.5,
+      "latestDate": "2027-01-01"
     },
     "hasForwardEps": false,
     "accumulationNote": "実績 PER は連動 ETF (QQQ) 経由でしか取れず、提供元が現在値しか出さないため過去に遡れない。"
@@ -23959,6 +23831,10 @@
       },
       {
         "date": "2026-12-01",
+        "value": null
+      },
+      {
+        "date": "2027-01-01",
         "value": null
       }
     ],
