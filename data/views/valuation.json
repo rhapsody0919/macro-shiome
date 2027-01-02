@@ -16757,15 +16757,15 @@
         "date": "2027-01-01",
         "index": 27264.36,
         "forwardPe": null,
-        "trailingPe": 24.52,
+        "trailingPe": 24.68,
         "forwardEps": null,
-        "trailingEps": 1111.9233278955955,
-        "earningsYield": 4.078303425774878,
+        "trailingEps": 1104.7147487844409,
+        "earningsYield": 4.051863857374392,
         "realRate": 2.8599999999999994,
-        "yieldSpread": 1.2183034257748782,
-        "fairValue": 34003.77149527815,
+        "yieldSpread": 1.1918638573743925,
+        "fairValue": 33783.32565090033,
         "fairValueBasis": 27264.36,
-        "overvaluation": -24.7187591980085,
+        "overvaluation": -23.910209705638906,
         "isForwardEpsHigh": false,
         "isTrailingEpsHigh": false
       }
@@ -16787,37 +16787,37 @@
     "correlation": {
       "halfYear": {
         "kind": "ok",
-        "r": -0.5940978565670578,
+        "r": -0.5941366902457168,
         "n": 20
       },
       "oneYear": {
         "kind": "ok",
-        "r": -0.5940978565670578,
+        "r": -0.5941366902457168,
         "n": 20
       },
       "all": {
         "kind": "ok",
-        "r": -0.5940978565670578,
+        "r": -0.5941366902457168,
         "n": 20
       }
     },
     "spreadDistribution": {
       "years": 5,
-      "mean": 0.8782808895213746,
-      "sd": 0.33810322265487835,
+      "mean": 0.8769589111013504,
+      "sd": 0.33675275908306285,
       "n": 20,
-      "latest": 1.2183034257748782,
-      "latestPercentile": 82.5,
+      "latest": 1.1918638573743925,
+      "latestPercentile": 72.5,
       "latestDate": "2027-01-01"
     },
     "forwardPeDistribution": null,
     "trailingPeDistribution": {
       "years": 5,
-      "mean": 28.067,
-      "sd": 3.165614765271552,
+      "mean": 28.075,
+      "sd": 3.1563678326102687,
       "n": 20,
-      "latest": 24.52,
-      "latestPercentile": 7.5,
+      "latest": 24.68,
+      "latestPercentile": 12.5,
       "latestDate": "2027-01-01"
     },
     "hasForwardEps": false,
@@ -23840,11 +23840,11 @@
     ],
     "distribution": {
       "years": 5,
-      "mean": 34.01901935283836,
-      "sd": 4.151346197050354,
-      "n": 56,
+      "mean": 33.96596955797548,
+      "sd": 4.170407551722945,
+      "n": 55,
       "latest": 41.17762140136851,
-      "latestPercentile": 99.10714285714286,
+      "latestPercentile": 99.0909090909091,
       "latestDate": "2026-08-01"
     }
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:59:57.729Z",
+  "generatedAt": "2027-01-02T08:39:28.992Z",
   "entries": [
     {
       "label": "Standard & Poors",
@@ -225,7 +225,7 @@
         "hy-spread",
         "ig-spread"
       ],
-      "nextReleaseDate": "2027-01-01",
+      "nextReleaseDate": "2027-01-04",
       "source": "fred"
     },
     {
